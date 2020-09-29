@@ -21,6 +21,8 @@ What is a Building Block?
 
 What is a Capability?
 
+[Diagonals](https://github.com/rokwire/rokwire-community/wiki/Diagonals)
+
 What are the existing applications built with Rokwire?
 
 [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
