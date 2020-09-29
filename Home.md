@@ -21,4 +21,6 @@ What is a Capability?
 
 What are the existing applications built with Rokwire?
 
+[Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
+
 How to Contribute?
