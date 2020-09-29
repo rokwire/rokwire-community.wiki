@@ -8,25 +8,24 @@ Rokwire Community is ready to engage with you! This Wiki will guide you through 
 
 Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illinois.edu/) for more information about upcoming events, educational resources, publications, and more!
 
-What is Rokwire?
+#### What is Rokwire?
+More to come soon!  
 
-What does Rokwire do?
+#### What does Rokwire do?
+More to come soon!   
 
-
-
-
-What is a Building Block?
+#### What is a Building Block?  
 
 [Definitions](https://github.com/rokwire/rokwire-community/wiki/Building-Block-Definitions), [Roks Taxonomy](https://github.com/rokwire/rokwire-community/wiki/Roks-Taxonomy)
 
-What is a Capability?
+#### What is a Capability?
 
 [Diagonals](https://github.com/rokwire/rokwire-community/wiki/Diagonals)
 
-What are the existing applications built with Rokwire?
+#### What are the existing applications built with Rokwire?
 
 [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
 
-How to Contribute?
+#### How to Contribute?
 
 [Bug Reports](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
