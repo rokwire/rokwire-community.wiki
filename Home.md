@@ -6,6 +6,8 @@
 
 Rokwire Community is ready to engage with you! This Wiki will guide you through the basic terminology of the Rokwire platform, in addition to the things you will need to be a successful contributor to this community! 
 
+Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illinois.edu/) for more information about upcoming events, educational resources, publications, and more!
+
 What is Rokwire?
 
 What does Rokwire do?
