@@ -1,0 +1,7 @@
+## Welcome to the rokwire-community wiki!
+
+<p align="center">
+  <img width="55%" height="55%" src="http://publish.illinois.edu/bradly-alicea/files/2020/09/R-community.png"><BR>
+</p>
+
+Rokwire Community is ready to engage with you! This Wiki will guide you through the basic terminology of the Rokwire platform, in addition to the things you will need to be a successful contributor to this community! 
