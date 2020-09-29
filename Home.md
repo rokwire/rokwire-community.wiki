@@ -17,6 +17,8 @@ What does Rokwire do?
 
 What is a Building Block?
 
+[Definitions](https://github.com/rokwire/rokwire-community/wiki/Building-Block-Definitions), [Roks Taxonomy](https://github.com/rokwire/rokwire-community/wiki/Roks-Taxonomy)
+
 What is a Capability?
 
 What are the existing applications built with Rokwire?
@@ -24,3 +26,5 @@ What are the existing applications built with Rokwire?
 [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
 
 How to Contribute?
+
+[Bug Reports](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
