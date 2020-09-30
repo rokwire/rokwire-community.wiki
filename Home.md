@@ -18,9 +18,9 @@ More to come soon!
 
 [Definitions](https://github.com/rokwire/rokwire-community/wiki/Building-Block-Definitions), [Roks Taxonomy](https://github.com/rokwire/rokwire-community/wiki/Roks-Taxonomy)
 
-#### What is a Capability?
+#### What are Capabilities and Talents?
 
-[Diagonals](https://github.com/rokwire/rokwire-community/wiki/Diagonals)
+[Capabilities and Talents](https://github.com/rokwire/rokwire-community/wiki/Capabilities-and-Talents)
 
 #### What are the existing applications built with Rokwire?
 
