@@ -16,7 +16,7 @@ You can become a contributor to the Rokwire community through a number of channe
 
 More information on contributing to the community:  
 
-[Bug Reports](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
+[Bug Reports and New Feature Requests](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports-and-New-Feature-Requests), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
 
 #### What is Rokwire?
 Rokwire is a software platform that enable smart communities, as well as better manage and navigate traditional community settings. The first set of applications, [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App) and [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois), have been implemented on the [University of Illinois Urbana-Champaign](https://illinois.edu/) campus. The Rokwire platform has a number of specialized components that enable personalized experiences, but also connect the many aspects of a large-scale community. 
