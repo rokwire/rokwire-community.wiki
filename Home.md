@@ -10,7 +10,11 @@ Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illino
 
 Read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
 
-#### How can I Contribute?
+#### How can I Contribute?  
+
+You can become a contributor to the Rokwire community through a number of channels. The first step is to join our Slack team or Discord server. The most traditional type of contribution is in the form of computer code (building blocks and apps). We also welcome other types of contributions, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. 
+
+More information on contributing to the community:  
 
 [Bug Reports](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
 
