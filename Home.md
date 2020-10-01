@@ -30,7 +30,7 @@ Capabilities are functional attributes of building blocks that allow building bl
 Talents are instances of capabilities as implemented in a specific application. This allows for the customization of capabilities that a diverse community of users require.
 
 #### What is a Building Block? 
-Rokwire consists of building blocks, which provides basic functionality that any large community would require. A building block is equivalent to a knowledge domain. Building blocks are interoperable with other building blocks, and collectively contribute to an Application. Building blocks can form a hierarchy nested within other building blocks, and are typically written in the Go language. Technically, building blocks exist separately on the App and on the backend, but are linked by capabilities.  
+Rokwire consists of building blocks, which provides basic functionality that any large community would require. A building block is equivalent to a knowledge domain. Building blocks are interoperable with other building blocks, and collectively contribute to an Application. Building blocks can form a hierarchy nested within other building blocks, and are typically written in the [Go language](https://tour.golang.org/). Technically, building blocks exist separately on the App and on the backend, but are linked by capabilities.  
 
 A good first step to creating a Rokwire application is to create a building block. Generally, building block has the following characteristics:  
 
