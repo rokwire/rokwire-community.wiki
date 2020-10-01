@@ -22,11 +22,7 @@ We are excited that you may be interested in contributing code to the Rokwire Pl
 
 [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct). The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu).
 
-#### What is Rokwire?  
-Rokwire is a software platform that enable smart communities, as well as better manage and navigate traditional community settings. The first set of applications, [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App) and [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois), have been implemented on the [University of Illinois Urbana-Champaign](https://illinois.edu/) campus. The Rokwire platform has a number of specialized components that enable personalized experiences, but also connect the many aspects of a large-scale community. 
-
-#### What can Rokwire do?
-Rokwire can provide information and coordination for a wide range of functions in your community, and is used to create mobile applications that allow for experiences tailored to a specific user. These applications are able to authenticate users, support user profiles, and present users with organized schedules of events. 
+### [What is Rokwire and What Can it Do?]()
 
 #### How does Rokwire work?
 Rokwire consists of building blocks, connections between building blocks, capabilities, and talents:
