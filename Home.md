@@ -28,7 +28,7 @@ We are excited that you may be interested in contributing code to the Rokwire Pl
 
 ### [What is a Building Block?](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F)
 
-### [What are Capabilities and Talents?](https://github.com/rokwire/rokwire-community/wiki/Capabilities-and-Talents)
+### [What are Capabilities and Talents?](https://github.com/rokwire/rokwire-community/wiki/What-are-Capabilities-and-Talents%3F)
 
 ### What are Existing Applications Built Using Rokwire?  
 
