@@ -22,16 +22,9 @@ We are excited that you may be interested in contributing code to the Rokwire Pl
 
 [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct). The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu).
 
-### [What is Rokwire and What Can it Do?]()
+### [What is Rokwire and What Can it Do?](https://github.com/rokwire/rokwire-community/wiki/What-is-Rokwire-and-What-Can-it-Do%3F)
 
-#### How does Rokwire work?
-Rokwire consists of building blocks, connections between building blocks, capabilities, and talents:
-
-__Building Blocks__ are the core component of the Rokwire platform. Connections between building blocks are key to Rokwire's functionality, allowing for a wide range of current and future Rokwire applications. 
-
-__Capabilities__ are functional attributes of building blocks that allow building blocks to be specified in the application domain. Capabilities provide Rokwire with the user functionality that smart communities require. 
-
-__Talents__ are instances of capabilities as implemented in a specific application. This allows for the customization of capabilities that a diverse community of users require.
+#### [How does Rokwire work?]()
 
 #### What is a Building Block? 
 Rokwire consists of building blocks, which provides basic functionality that any large community would require. A building block is equivalent to a knowledge domain. Building blocks are interoperable with other building blocks, and collectively contribute to an Application. Building blocks can form a hierarchy nested within other building blocks, and are typically written in the [Go language](https://tour.golang.org/). Technically, building blocks exist separately on the App and on the backend, but are linked by capabilities.  
