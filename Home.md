@@ -10,6 +10,10 @@ Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illino
 
 Read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
 
+#### How can I Contribute?
+
+[Bug Reports](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
+
 #### What is Rokwire?
 Rokwire is a software platform that enable smart communities, as well as better manage and navigate traditional community settings. The first set of applications, [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App) and [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois), have been implemented on the University of Illinois Urbana-Champaign campus. The Rokwire platform has a number of specialized components that enable personalized experiences, but also connect the many aspects of a large-scale community. 
 
@@ -37,7 +41,8 @@ A good first step to creating a Rokwire application is to create a building bloc
 * must be open source.  
   
 Your only limitations are as follows:
-Changes to existing building blocks will need to be approved by Rokwire source governance team, and all building blocks must exist in every instance of the Rokwire platform.  
+* changes to existing building blocks will need to be approved by Rokwire source governance team
+* all building blocks must exist in every instance of the Rokwire platform.  
 
 #### More information about Building Blocks
   
@@ -50,7 +55,3 @@ Changes to existing building blocks will need to be approved by Rokwire source g
 #### Existing applications built with Rokwire?
 
 [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
-
-#### How can I Contribute?
-
-[Bug Reports](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
