@@ -26,12 +26,10 @@ We are excited that you may be interested in contributing code to the Rokwire Pl
 
 ### [How does Rokwire work?](https://github.com/rokwire/rokwire-community/wiki/How-does-Rokwire-work%3F)
 
-### [What is a Building Block?](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F). 
+### [What is a Building Block?](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F)
 
-#### More information about Capabilities and Talents?
+### [What are Capabilities and Talents?](https://github.com/rokwire/rokwire-community/wiki/Capabilities-and-Talents)
 
-[Capabilities and Talents](https://github.com/rokwire/rokwire-community/wiki/Capabilities-and-Talents)
-
-#### Existing applications built with Rokwire?
+### What are Existing Applications Built Using Rokwire?  
 
 [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
