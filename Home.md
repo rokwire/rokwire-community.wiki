@@ -10,15 +10,23 @@ Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illino
 
 Read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
 
-#### How can I Contribute?  
+#### How Can I Contribute?  
 
-You can become a contributor to the Rokwire community through a number of channels. The first step is to join our Slack team or Discord server. The most traditional type of contribution is in the form of computer code (building blocks and apps). We also welcome other types of contributions, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. 
+You can become a contributor to the Rokwire community through a number of channels. The first step is to join our Slack team or Discord server. The most traditional type of contribution is in the form of computer code (building blocks and apps).  
 
-More information on contributing to the community:  
+We welcome various kinds of contributions, such as Reporting Bugs, Requesting Features/Enhancements, Contributing Code. You can start by searching the existing issues and pull requests in the Rokwire GitHub repositories. It will help to see if what you are planning to contribute is already under discussion.  
 
-[Bug Reports and New Feature Requests](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports-and-New-Feature-Requests), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
+Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you and receiving your contribution!   
 
-#### What is Rokwire?
+#### More Information on Contributing to the Community:  
+
+[Bug Reports and New Feature Requests](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports-and-New-Feature-Requests), [License](https://github.com/rokwire/rokwire-community/wiki/Licensing), [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct), [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance). 
+
+We are excited that you may be interested in contributing code to the Rokwire Platform. To maintain standards of programming and to keep things manageable, we request that you follow the workflow shared below. You will need to sign the Rokwire Contributors License Agreement (CLA) before we can accept your code contributions. Please complete and sign the CLA and then scan and email a pdf file of the CLA to rokwire@illinois.edu. If necessary, you can send an original signed agreement to Rokwire, University of Illinois, 331 Grainger Engineering Library, 1301 W. Springfield Avenue, MC-274, Urbana, Illinois 61801.  
+
+The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu).
+
+#### What is Rokwire?  
 Rokwire is a software platform that enable smart communities, as well as better manage and navigate traditional community settings. The first set of applications, [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App) and [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois), have been implemented on the [University of Illinois Urbana-Champaign](https://illinois.edu/) campus. The Rokwire platform has a number of specialized components that enable personalized experiences, but also connect the many aspects of a large-scale community. 
 
 #### What can Rokwire do?
@@ -27,11 +35,11 @@ Rokwire can provide information and coordination for a wide range of functions i
 #### How does Rokwire work?
 Rokwire consists of building blocks, connections between building blocks, capabilities, and talents:
 
-Building Blocks are the core component of the Rokwire platform. Connections between building blocks are key to Rokwire's functionality, allowing for a wide range of current and future Rokwire applications. 
+__Building Blocks__ are the core component of the Rokwire platform. Connections between building blocks are key to Rokwire's functionality, allowing for a wide range of current and future Rokwire applications. 
 
-Capabilities are functional attributes of building blocks that allow building blocks to be specified in the application domain. Capabilities provide Rokwire with the user functionality that smart communities require. 
+__Capabilities__ are functional attributes of building blocks that allow building blocks to be specified in the application domain. Capabilities provide Rokwire with the user functionality that smart communities require. 
 
-Talents are instances of capabilities as implemented in a specific application. This allows for the customization of capabilities that a diverse community of users require.
+__Talents__ are instances of capabilities as implemented in a specific application. This allows for the customization of capabilities that a diverse community of users require.
 
 #### What is a Building Block? 
 Rokwire consists of building blocks, which provides basic functionality that any large community would require. A building block is equivalent to a knowledge domain. Building blocks are interoperable with other building blocks, and collectively contribute to an Application. Building blocks can form a hierarchy nested within other building blocks, and are typically written in the [Go language](https://tour.golang.org/). Technically, building blocks exist separately on the App and on the backend, but are linked by capabilities.  
