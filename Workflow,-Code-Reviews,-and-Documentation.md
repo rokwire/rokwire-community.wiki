@@ -1,0 +1,20 @@
+## Development Workflow
+Create a GitHub account, if you don’t already have one.
+Start the development workflow either by creating a new issue or by starting from an already existing issue in the repository. As previously discussed, an issue can be either a bug report or a feature request. When creating a new GitHub issue, please make sure to include as many details as possible. If starting from an existing GitHub issue, please make sure that you understand it clearly, and if not, please share your questions/comments in the issue to get things clarified before you start writing code. When working on a new feature request, it will be a good idea to have discussions with the Rokwire Open Source community through GitHub issues, before starting design and development.
+Create a fork of the repository and clone it to your development machine.
+Check out the develop branch.
+Create a feature or bugfix branch depending on the issue that you are trying to resolve. Please use the following naming convention for naming branches: <feature|bugfix>/<GitHub issue number>-<short description separated by hyphens>. For example, feature/201-add-support-for-kubernetes  
+
+### Implement the new feature or bugfix on your branch
+From your branch in the forked repository, make a pull request against the develop branch in the root repository. Please follow the instructions in the pull request template.
+Please link your pull request to the GitHub issue that you are trying to implement or fix. Please see the relevant GitHub documentation on this.
+When the pull request is created, the code repository maintainer(s) gets added as reviewers automatically. Work with the maintainer(s) to get your change reviewed. The maintainer(s) may also invite other experts or developers as reviewers.
+After your pull request is reviewed and approved by the maintainer(s), it will be merged to the develop branch using a squash commit.
+After merging your branch to the remote develop branch, pull the latest code from the remote repository to your fork repository to view your change in your development environment.
+At this point, you may want to delete your feature/bugfix branch in your fork repository.
+
+## Code Reviews
+Each repository will have at least one maintainer who will be responsible for reviewing the incoming pull request. In certain situations, other contributors may also be brought in as reviewers by the maintainer. After a pull request gets successfully reviewed, the incoming branch is merged to the develop branch. To keep the commit history clean, we will try to squash the commits into a single commit for each merge onto the develop branch. 
+
+## Documentation
+Currently, most of the developer documentation is available as READMEs in the code repositories. We describe the various API endpoints using the OpenAPI specification. The Rokwire Platform API documentation is available for your reference at https://api.rokwire.illinois.edu/docs/.
