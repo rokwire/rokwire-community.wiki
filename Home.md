@@ -8,7 +8,7 @@ Rokwire Community is ready to engage with you! This Wiki will guide you through 
 
 Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illinois.edu/) for more information about upcoming events, educational resources, publications, and more!
 
-Read about our [Open Source Community Values](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
+Read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
 
 #### What is Rokwire?
 More to come soon!  
