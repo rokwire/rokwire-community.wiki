@@ -12,11 +12,7 @@ Read about our [Open Source Community Guiding Principles](https://github.com/rok
 
 #### How Can I Contribute?  
 
-You can become a contributor to the Rokwire community through a number of channels. The first step is to join our Slack team or Discord server. The most traditional type of contribution is in the form of computer code (building blocks and apps).  
-
-We welcome various kinds of contributions, such as Reporting Bugs, Requesting Features/Enhancements, Contributing Code. You can start by searching the existing issues and pull requests in the Rokwire GitHub repositories. It will help to see if what you are planning to contribute is already under discussion.  
-
-Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you and receiving your contribution!   
+You can become a contributor to the Rokwire community through a number of channels. The first step is to join our [Slack team](https://launchpass.com/rokwirecommunity/) or [Discord server](https://launchpass.com/rokwire-community). The most traditional type of contribution is in the form of computer code (building blocks and apps). This includes reporting bugs, requesting features/enhancements, and contributing code. Searching the existing issues and pull requests in the Rokwire GitHub repositories to see if what you are planning to contribute is already under discussion.  Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you and receiving your contribution!   
 
 #### More Information on Contributing to the Community:  
 
