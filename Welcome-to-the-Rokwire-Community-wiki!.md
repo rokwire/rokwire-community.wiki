@@ -1,5 +1,3 @@
-## Welcome to the Rokwire Community wiki!
-
 <p align="center">
   <img width="55%" height="55%" src="http://publish.illinois.edu/bradly-alicea/files/2020/09/R-community.png"><BR>
 </p>
@@ -10,17 +8,19 @@ Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illino
 
 Read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
 
-#### How Can I Contribute?  
+### How Can I Contribute?  
 
 You can become a contributor to the Rokwire community through a number of channels. The first step is to join our [Slack team](https://launchpass.com/rokwirecommunity/) or [Discord server](https://launchpass.com/rokwire-community). The most traditional type of contribution is in the form of computer code (building blocks and apps). This includes reporting bugs, requesting features/enhancements, and contributing code. Searching the existing issues and pull requests in the Rokwire GitHub repositories to see if what you are planning to contribute is already under discussion.  Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you and receiving your contribution!   
 
-#### More Information on Contributing to the Community:  
+### Contributing to the Community  
 
 We are excited that you may be interested in contributing code to the Rokwire Platform. To maintain standards of programming and to keep things manageable, we request that you follow our [open-source workflow procedure](https://github.com/rokwire/rokwire-community/wiki/Workflow,-Code-Reviews,-and-Documentation). You may also want to read more about [Bug Reports and New Feature Requests](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports-and-New-Feature-Requests) and our [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance) structure. 
 
-[License](https://github.com/rokwire/rokwire-community/wiki/Licensing). You will need to sign the Rokwire Contributors License Agreement (CLA) before we can accept your code contributions. Please complete and sign the CLA and then scan and email a pdf file of the CLA to rokwire@illinois.edu. If necessary, you can send an original signed agreement to Rokwire, University of Illinois, 331 Grainger Engineering Library, 1301 W. Springfield Avenue, MC-274, Urbana, Illinois 61801.  
+#### [License](https://github.com/rokwire/rokwire-community/wiki/Licensing). 
+You will need to sign the Rokwire Contributors License Agreement (CLA) before we can accept your code contributions. Please complete and sign the CLA and then scan and email a pdf file of the CLA to rokwire@illinois.edu. If necessary, you can send an original signed agreement to Rokwire, University of Illinois, 331 Grainger Engineering Library, 1301 W. Springfield Avenue, MC-274, Urbana, Illinois 61801.  
 
-[Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct). The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu).
+#### [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct). 
+The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu).
 
 ### [What is Rokwire and What Can it Do?](https://github.com/rokwire/rokwire-community/wiki/What-is-Rokwire-and-What-Can-it-Do%3F)
 
