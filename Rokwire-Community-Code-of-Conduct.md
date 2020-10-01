@@ -1,5 +1,3 @@
-# Rokwire Code of Conduct
-
 The Rokwire Code of Conduct outlines expectations of participant behaviors and responsibilities within the Rokwire open source community, as well as steps to reporting unacceptable behavior. This code is not exhaustive or complete. It distills our common understanding of a collaborative, shared environment, and our goals. We expect it to be followed in spirit as much as in the letter.
 
 Our code both protects the integrity of the Rokwire community and establishes boundaries to ensure an inclusive, ethical culture. We are committed to providing a welcoming and inspiring community for all. The expected behaviors described in this code of conduct are communicated, monitored, and administered by the Rokwire open source community, with escalation through the Rokwire Open Source Community Manager.
