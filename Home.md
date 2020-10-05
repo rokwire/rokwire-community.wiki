@@ -24,7 +24,7 @@ We are excited that you may be interested in contributing code to the Rokwire Pl
 #### [License](https://github.com/rokwire/rokwire-community/wiki/Licensing). 
 You will need to sign the Rokwire Contributors License Agreement (CLA) before we can accept your code contributions. Please complete and sign the CLA and then scan and email a pdf file of the CLA to rokwire@illinois.edu. If necessary, you can send an original signed agreement to Rokwire, University of Illinois, 331 Grainger Engineering Library, 1301 W. Springfield Avenue, MC-274, Urbana, Illinois 61801.  
 
-Rokwire is licensed under the [Apache license (Version 2.0)](https://github.com/rokwire/rokwire-community/wiki/Apache-license)
+Rokwire is governed under terms of the [Apache license (Version 2.0)](https://github.com/rokwire/rokwire-community/wiki/Apache-license)
 
 #### [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct). 
 The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu).
