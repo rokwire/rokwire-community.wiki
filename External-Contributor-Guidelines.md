@@ -1,1 +1,1 @@
-## External Contributor Guidelines. 
+Are you looking to license the Rokwire platform for your institution? View our [contributor's licensing agreement](https://github.com/rokwire/rokwire-community/wiki/Contributors'-License-Agreement) for more information. Are you an individual or small group seeking to learn and create new parts of the platform? View our [open source license (Apache 2.0)](https://github.com/rokwire/rokwire-community/wiki/Apache-license) for more information.
