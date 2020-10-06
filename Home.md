@@ -9,7 +9,7 @@ Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illino
 
 Are you already part of the Rokwire initiative? Then read our [internal contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/Internal-Contributor-Guidelines). Are you new to Rokwire? Read our [external contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/External-Contributor-Guidelines). Everyone should read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
 
-### [How Do I Get Started?](https://github.com/rokwire/rokwire-community/wiki/How-do-I-Get-Started%3F)
+### [How Do I Get On Board?](https://github.com/rokwire/rokwire-community/wiki/How-do-I-Get-Started%3F)
 
 ### [Community Events](https://github.com/rokwire/rokwire-community/wiki/Community-Events)
 
