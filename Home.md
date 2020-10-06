@@ -9,6 +9,8 @@ Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illino
 
 Are you already part of the Rokwire initiative? Then read our [internal contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/Internal-Contributor-Guidelines). Are you new to Rokwire? Read our [external contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/External-Contributor-Guidelines). Everyone should read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
 
+### Community Events
+
 ### How Can I Contribute?  
 
 You can become a contributor to the Rokwire community through a number of channels. The first step is to join our [Slack team](https://launchpass.com/rokwirecommunity/) or [Discord server](https://launchpass.com/rokwire-community). [Subscribe to our newsletter](https://forms.gle/oTKHELvC1u4hMxUL8) to stay up to date on our various projects and events. Or check out our [educational initiatives](http://rokwirecommunity.web.illinois.edu/education.html) to learn more about opportunities you can engage in to learn more about Rokwire.
@@ -17,7 +19,7 @@ The most traditional type of contribution is in the form of computer code (build
 
 Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you and receiving your contribution!   
 
-### Contributing to the Community  
+### [Contributing to the Community](https://github.com/rokwire/rokwire-community/wiki/Community-Events)  
 
 We are excited that you may be interested in contributing code to the Rokwire Platform. To maintain standards of programming and to keep things manageable, we request that you follow our [open-source workflow procedure](https://github.com/rokwire/rokwire-community/wiki/Workflow,-Code-Reviews,-and-Documentation). You may also want to read more about [Bug Reports and New Feature Requests](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports-and-New-Feature-Requests) and our [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance) structure. 
 
