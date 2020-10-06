@@ -1,6 +1,6 @@
 # Welcome to the Rokwire Community wiki!  
 <p align="center">
-  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/R-community-graphic.jpeg"><BR>
+  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/Rokwire-comm-graphic.jpg"><BR>
 </p>
 
 Rokwire Community is ready to engage with you! This Wiki will guide you through the basic terminology of the Rokwire platform, in addition to the things you will need to be a successful contributor to this community! 
