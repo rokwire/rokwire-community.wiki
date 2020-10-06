@@ -1,4 +1,4 @@
-## Welcome to the Rokwire Community wiki!  
+# Welcome to the Rokwire Community wiki!  
 <p align="center">
   <img width="55%" height="55%" src="http://publish.illinois.edu/bradly-alicea/files/2020/09/R-community.png"><BR>
 </p>
