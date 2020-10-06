@@ -13,6 +13,10 @@ Are you already part of the Rokwire initiative? Then read our [internal contribu
 
 ### [Community Events](https://github.com/rokwire/rokwire-community/wiki/Community-Events)
 
+### Educational Opportunities
+
+If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/) and our forthcoming participation in [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code)
+
 ### How Can I Contribute?  
 
 You can become a contributor to the Rokwire community through a number of channels. The first step is to join our [Slack team](https://launchpass.com/rokwirecommunity/) or [Discord server](https://launchpass.com/rokwire-community). [Subscribe to our newsletter](https://forms.gle/oTKHELvC1u4hMxUL8) to stay up to date on our various projects and events. Or check out our [educational initiatives](http://rokwirecommunity.web.illinois.edu/education.html) to learn more about opportunities you can engage in to learn more about Rokwire.
