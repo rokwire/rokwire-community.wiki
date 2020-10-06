@@ -1,6 +1,6 @@
 # Welcome to the Rokwire Community wiki!  
 <p align="center">
-  <img width="55%" height="55%" src="http://publish.illinois.edu/bradly-alicea/files/2020/09/R-community.png"><BR>
+  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/R-community-graphic.jpeg"><BR>
 </p>
 
 Rokwire Community is ready to engage with you! This Wiki will guide you through the basic terminology of the Rokwire platform, in addition to the things you will need to be a successful contributor to this community! 
@@ -8,6 +8,10 @@ Rokwire Community is ready to engage with you! This Wiki will guide you through 
 Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illinois.edu/) for more information about upcoming events, educational resources, publications, and more!
 
 Are you already part of the Rokwire initiative? Then read our [internal contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/Internal-Contributor-Guidelines). Are you new to Rokwire? Read our [external contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/External-Contributor-Guidelines). Everyone should read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)!
+
+<p align="center">
+  <img width="55%" height="55%" src="http://publish.illinois.edu/bradly-alicea/files/2020/09/R-community.png"><BR>
+</p>
 
 ### [How Do I Get On Board?](https://github.com/rokwire/rokwire-community/wiki/How-do-I-Get-Started%3F)
 
