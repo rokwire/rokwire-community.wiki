@@ -1,1 +1,1 @@
-Projects for Google Summer of Code, Summer 2021 coming soon!
+Projects for [Google Summer of Code](https://summerofcode.withgoogle.com/), Summer 2021 coming soon!
