@@ -1,0 +1,1 @@
+Projects for Google Summer of Code, Summer 2021 coming soon!
