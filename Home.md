@@ -30,7 +30,7 @@ The most traditional type of contribution is in the form of computer code (build
 Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you and receiving your contribution!   
 
 <p align="center">
-  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/community_build.png"><BR>
+  <img width="8%" height="8%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/community_build.png"><BR>
 </p>
 
 ### Contributing to the Community  
