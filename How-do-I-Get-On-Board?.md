@@ -1,1 +1,3 @@
-## How do I Get On Board?  
+To get started, you will want to get engaged with our onboarding process. Stay up to date with our new community features by visiting the [Onboarding page](http://rokwirecommunity.web.illinois.edu/onboarding.html) of the [Rokwire Community](http://rokwirecommunity.web.illinois.edu/) website. 
+
+* for interactive discussion and chat-based events, you will want to join our [Slack team](https://launchpass.com/rokwirecommunity/) and [Discord server](https://launchpass.com/rokwire-community)
