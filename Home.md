@@ -45,6 +45,10 @@ Rokwire is governed under terms of the [Apache license (Version 2.0)](https://gi
 #### [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct). 
 The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu).
 
+#### [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)
+
+#### [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
+
 <p align="center">
   <img width="40%" height="40%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/rokwire-logo.png"><BR>
 </p>
