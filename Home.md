@@ -35,7 +35,7 @@ Other types of contributions are also welcome, from conceptual advances to atten
 
 ### Contributing to the Community  
 
-We are excited that you may be interested in contributing code to the Rokwire Platform. To maintain standards of programming and to keep things manageable, we request that you follow our [open-source workflow procedure](https://github.com/rokwire/rokwire-community/wiki/Workflow,-Code-Reviews,-and-Documentation). You may also want to read more about [Bug Reports, Accessibility Reports, and New Feature Requests](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports,-Accessibility-Reports,-and-New-Feature-Requests) and our [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance) structure. 
+We are excited that you may be interested in contributing code to the Rokwire Platform. To maintain standards of programming and to keep things manageable, we request that you follow our [open-source workflow procedure](https://github.com/rokwire/rokwire-community/wiki/Workflow,-Code-Reviews,-and-Documentation). You may also want to read more about [Bug Reports, Accessibility Reports, and New Feature Requests](https://github.com/rokwire/rokwire-community/wiki/Bug-Reports,-Accessibility-Reports,-and-New-Feature-Requests).
 
 #### [License](https://github.com/rokwire/rokwire-community/wiki/Licensing). 
 You will need to sign the Rokwire Contributors License Agreement (CLA) before we can accept your code contributions. Please complete and sign the CLA and then scan and email a pdf file of the CLA to rokwire@illinois.edu. If necessary, you can send an original signed agreement to Rokwire, University of Illinois, 331 Grainger Engineering Library, 1301 W. Springfield Avenue, MC-274, Urbana, Illinois 61801.  
