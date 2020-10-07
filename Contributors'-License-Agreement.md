@@ -1,1 +1,0 @@
-## Contributors' License Agreement
