@@ -1,1 +1,1 @@
-[External link](Rokwire Contributors License Agreement (CLA)) from Rokwire.org
+[External link](https://rokwire.org/wp-content/uploads/2020/09/Rokwire_CLA.pdf) from Rokwire.org
