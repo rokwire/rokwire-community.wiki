@@ -3,7 +3,9 @@ Rokwire consists of building blocks, which provides basic functionality that any
 
 Building blocks can form a hierarchy nested within other building blocks, and are typically written in the [Go language](https://tour.golang.org/). Technically, building blocks exist separately on the App and on the backend, but are linked by capabilities.  
 
-![](https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/GOLANG-logo.png)
+<p align="center">
+  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/GOLANG-logo.png"><BR>
+</p>
 
 A good first step to creating a Rokwire application is to create a building block. Generally, building block has the following characteristics:  
 
