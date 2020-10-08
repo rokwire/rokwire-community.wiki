@@ -19,7 +19,7 @@ Are you already part of the Rokwire initiative? Then read our [internal contribu
 
 ### Educational Opportunities
 
-If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/) and our forthcoming participation in [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code)
+If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/) and our forthcoming participation in [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code). Are you a student at the University of Illinois Urbana-Champaign? Learn about a Rokwire course we are planning for Spring 2021! (details to come).
 
 ### How Can I Contribute?  
 
