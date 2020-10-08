@@ -22,7 +22,11 @@ A good first step to creating a Rokwire application is to create a building bloc
 * should be able to be upgraded without requiring other building blocks to update.  
 
 * must be made open source.  
-  
+
+<p align="center">
+  <img width="35%" height="35%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/reconfig-open-source.png"><BR>
+</p>
+
 Your only limitations are as follows:
 
 * changes to existing building blocks will need to be approved by Rokwire source governance team.
