@@ -6,13 +6,19 @@ Building blocks can form a hierarchy nested within other building blocks, and ar
 A good first step to creating a Rokwire application is to create a building block. Generally, building block has the following characteristics:  
 
 * considers implementation and usage, and evolves to exploit technology and standards.  
+
 * may be assembled from other building blocks.  
+
 * is re-usable and replaceable, and well specified.  
+
 * should be able to be upgraded without requiring other building blocks to update.  
-* must be open source.  
+
+* must be made open source.  
   
 Your only limitations are as follows:
-* changes to existing building blocks will need to be approved by Rokwire source governance team
+
+* changes to existing building blocks will need to be approved by Rokwire source governance team.
+
 * all building blocks must exist in every instance of the Rokwire platform.  
 
 #### More information about Building Blocks
