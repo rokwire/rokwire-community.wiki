@@ -1,3 +1,5 @@
+### Existing Building Blocks
+
 | Building Block Name                          | Release Date  | Developer  | Theme         | 
 |----------------------------------------------|---------------|------------|---------------|
 | App Configuration                            |  Oct 2019     |  NCSA      | Foundation    |
@@ -14,3 +16,13 @@
 | Capabilities Catalog/Config                  |  Aug 2020     |  NCSA      | Foundation    |
 | Resource Availability (Space Reservation)    |  Aug 2020     |  SAT/NCSA  | Groups        |
 | Student Information                          |  Aug 2020     |  Tech Services | Student Success    |
+
+### Proposed Building Blocks
+| Building Block Name                          | Theme             | 
+|----------------------------------------------|-------------------|
+| Notification                                 | Student Success   |
+| Reminder/To Do                               | Student Success   |
+| Space Utilization/Attendance                 | Groups            |
+| Location                                     | Foundation        |
+| Campaigns                                    | Dining            |
+| Dining/Food and Beverage Menu/Location       | Dining            |
