@@ -2,7 +2,7 @@ The procedure for submitting a bug report or feature request are described in th
 
 Instructions for making a bug report or feature requesting the Github GUI:
 
-* in your repo of interest (e.g. rokwire/Safer Illinois), go to the Issues tab, and click on "New Issue".
+* fill out our [feature request](https://github.com/rokwire/test-permissions-repo/issues/new?template=feature_request.md) form, or go to your repo of interest (e.g. rokwire/Safer Illinois), go to the Issues tab, and click on "New Issue".
 
 <p align="center">
   <img width= 50% height= 50% src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/new-issue-button.png">
