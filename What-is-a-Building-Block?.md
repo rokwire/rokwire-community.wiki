@@ -1,5 +1,5 @@
 #### What is a Building Block? 
-Rokwire consists of building blocks, which provides basic functionality that any large community would require. A building block is equivalent to a knowledge domain. Building blocks are interoperable with other building blocks, and collectively contribute to an Application. 
+Rokwire consists of building blocks, which provides basic functionality that any large community would require. A building block is equivalent to a knowledge domain. Building blocks are interoperable with other building blocks, and collectively contribute to an Application. Check out [our list](https://github.com/rokwire/rokwire-community/wiki/Building-Block-Definitions) of current and proposed building blocks [here](https://github.com/rokwire/rokwire-community/wiki/Building-Block-Definitions).
 
 Building blocks can form a hierarchy nested within other building blocks, and are typically written in the [Go language](https://tour.golang.org/). Technically, building blocks exist separately on the App and on the backend, but are linked by capabilities.  
 
