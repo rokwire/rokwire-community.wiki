@@ -35,4 +35,4 @@ Your only limitations are as follows:
 
 #### More information about Building Blocks
   
-[Definitions](https://github.com/rokwire/rokwire-community/wiki/Building-Block-Definitions), [Building Block Taxonomy](https://github.com/rokwire/rokwire-community/wiki/Building-Blocks-Taxonomy)
+[Definitions](https://github.com/rokwire/rokwire-community/wiki/Building-Block-Definitions), [Rokwire Definitions and Dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Definitions-and-Dictionary)
