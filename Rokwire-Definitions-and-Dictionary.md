@@ -9,11 +9,10 @@ A review of Building Blocks, Capabilities, and Talents is discussed in [How does
 
 <p align="center">
   <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png"><BR>
-  [Click to enlarge](https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png).
+  <A HREF="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png">Click to enlarge</A>.
 </p>
 
-
-## Definitions
+## Definitions:
 __Service:__  We will avoid using the term “Service” throughout this document because it means different things to different people and tends to confuse the issue.
 
 __Backend:__ The Backend is the preferred terminology when referring to building block code, capability code and the infrastructure for a rokwire instance.  This is distinct from the user device, the app running on the device.  
