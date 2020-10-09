@@ -50,3 +50,5 @@ __Rokwire Data Dictionary:__ The Data Dictionary is the authoritative source of 
 
 __UUID:__ A Universally Unique Identifier. This is a unique, immutable id provided by the Rokwire platform on first interaction  with the client application.  This is associated with non-PII information. The UUID is used to track user preferences and is included with most if not all information exchanges with the platform.  
 
+See also: [Event Categories](https://github.com/rokwire/rokwire-community/wiki/Event-Categories)
+
