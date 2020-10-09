@@ -9,7 +9,7 @@ A review of Building Blocks, Capabilities, and Talents is discussed in [How does
 
 <p align="center">
   <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png"><BR>
-  Click to enlarge
+  [Click to enlarge](https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png).
 </p>
 
 
