@@ -7,6 +7,12 @@ Details of Building Block properties is discussed in [What is a building block](
 
 A review of Building Blocks, Capabilities, and Talents is discussed in [How does Rokwire work](https://github.com/rokwire/rokwire-community/wiki/How-does-Rokwire-work%3F)?
 
+<p align="center">
+  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png"><BR>
+  Click to enlarge
+</p>
+
+
 ## Definitions
 __Service:__  We will avoid using the term “Service” throughout this document because it means different things to different people and tends to confuse the issue.
 
