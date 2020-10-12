@@ -2,3 +2,5 @@ We expect all coding contributors to adhere to our [work flow, code review, and 
 
 For non-coding contributors: we expect contributors to adhere to the [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Community-Code-of-Conduct) and work in the spirit of the [Open Source Community](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles) guiding principles. We also expect contributors to work according to the [internal](https://github.com/rokwire/rokwire-community/wiki/Internal-Contributor-Guidelines) or [external](https://github.com/rokwire/rokwire-community/wiki/External-Contributor-Guidelines) contributor guidelines.
 
+All contributors to apps will adhere to our [Terms of Service (ToS)]()
+
