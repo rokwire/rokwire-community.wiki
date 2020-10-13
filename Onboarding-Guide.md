@@ -1,1 +1,1 @@
-## External Link to [Rokwire Community Substack](https://rokwirecommunity.substack.com/p/onboarding-guide-to-rokwire-community)
+External Link to [Rokwire Community Substack](https://rokwirecommunity.substack.com/p/onboarding-guide-to-rokwire-community)
