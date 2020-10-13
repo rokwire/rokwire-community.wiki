@@ -1,1 +1,1 @@
-[External link](https://rokwire.org/wp-content/uploads/2020/09/Rokwire_CLA.pdf) from Rokwire.org
+[External link](https://rokwire.org/wp-content/uploads/2020/09/Rokwire_CLA.pdf) to Rokwire.org
