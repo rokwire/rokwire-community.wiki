@@ -16,6 +16,8 @@ The Rokwire open source community is:
   - Behavior that could be perceived as sexual attention
   - Advocating for or encouraging any of the above behaviors
 - **Respectfully Curious about Why We Disagree.** Disagreements, both social and technical, happen all the time. Being unable to understand why someone holds a viewpoint doesn’t mean that they’re wrong. We might all experience some frustration now and then, but we do not allow that frustration to turn into a personal attack. We resolve disagreements and differing views constructively instead of blaming each other. Our focus is learning from our mistakes and helping to resolve issues together. The strength of our community comes from its diversity, and a community cannot be productive when people feel uncomfortable or threatened.
+**Mindful of Upholding Standards of Academic Integrity**
+
 ## Reporting Code of Conduct Issues
 If you experience or witness unacceptable behavior—or have any other concerns—please report it by contacting us via rokwire@illinois.edu. In your report please include:
 
