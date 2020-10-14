@@ -1,4 +1,4 @@
-As an internal contributor, we have two main conduits for communication:
+As an internal contributor, we provide two main conduits for communicating contribution opportunities:
 
 Please join the discussion on Github in [@rokwire/contributors](https://github.com/orgs/rokwire/teams/contributors). This is an open communication channel for Members of the Github organization.
 
