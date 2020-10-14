@@ -1,1 +1,5 @@
-## Internal Contributor Guidelines. 
+As an internal contributor, we have two main conduits for communication:
+
+Please join the discussion on Github in [@rokwire/contributors](https://github.com/orgs/rokwire/teams/contributors). This is an open communication channel for Members of the Github organization.
+
+If you are a member of the Rokwire Slack team, please join the [#community-events](https://rokwire-workspace.slack.com/archives/C019JHQ87KR) channel. In this channel, we will make announcements about community features, events, and special opportunities relevant to people who work with Rokwire on a daily basis.
