@@ -9,17 +9,26 @@
 | Logging                                      |  Oct 2019     |  NCSA      | Foundation    |
 | Profile                                      |  Oct 2019     |  NCSA      | Foundation    |
 | Sports                                       |  Oct 2019     |  Inabyte   | Athletics     |
-| Events Manager - Super Events Enhancement    |  Jan 2020     |  NCSA      | Events        |   | Talent Server                                |  Jan 2020     |  Inabyte   | Foundation    |   | Polling/Survey                               |  Jan 2020     |  Inabyte   | Groups        |
-| Transportation                               |  Jan 2020     |  Inabyte   | Transportation|       | Groups                                       |  Aug 2020     |  Inabyte   | Groups        |
-| File Storage                                 |  Aug 2020     |  Inabyte   |               |
-| Capability/Talent Packager                   |  Aug 2020     |  NCSA      | Foundation    |
-| Capabilities Catalog/Config                  |  Aug 2020     |  NCSA      | Foundation    |
-| Resource Availability (Space Reservation)    |  Aug 2020     |  SAT/NCSA  | Groups        |
-| Student Information                          |  Aug 2020     |  Tech Services | Student Success    |
+| Events Manager - Super Events Enhancement    |  Jan 2020     |  NCSA      | Events        |   
+| Talent Server                                |  Jan 2020     |  Inabyte   | Foundation    |   
+| Polling/Survey                               |  Jan 2020     |  Inabyte   | Groups        |
+| Transportation                               |  Jan 2020     |  Inabyte   | Transportation|       
+| Groups                                       |  Aug 2020     |  Inabyte   | Groups        |
+
+
+### Under Development
+| Building Block Name                          | Developer            | Theme               | 
+|----------------------------------------------|----------------------|---------------------|
+| File Storage                                 |  Inabyte             |                     |
+| Capability/Talent Packager                   |  NCSA                | Foundation          |
+
 
 ### Proposed Building Blocks
 | Building Block Name                          | Theme             | 
 |----------------------------------------------|-------------------|
+| Capabilities Catalog/Config                  | Foundation        | 
+| Resource Availability (Space Reservation)    | Groups            |
+| Student Information                          | Student Success   |
 | Notification                                 | Student Success   |
 | Reminder/To Do                               | Student Success   |
 | Space Utilization/Attendance                 | Groups            |
