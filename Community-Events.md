@@ -2,6 +2,8 @@ We have many community events held throughout the year. Check out the [events pa
 
 * Hackathon/Ideas Festivals.
 
+* design and programming Sprints
+
 * semester-long courses.
 
 * live-streamed content and general meetings.
