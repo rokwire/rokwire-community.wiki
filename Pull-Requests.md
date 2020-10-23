@@ -1,6 +1,6 @@
 <p align="center">
-  <img width="60%" height="60%" src="">
-[Image source](https://confluence.atlassian.com/bitbucketserver/using-forks-in-bitbucket-server-776639958.html)
+  <img width="60%" height="60%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/forking-and-merging.png">
+<BR>[Image source](https://confluence.atlassian.com/bitbucketserver/using-forks-in-bitbucket-server-776639958.html)
 </p>
 
 
