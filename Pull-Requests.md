@@ -1,1 +1,1 @@
-An example of how to make a pull request coming soon! 
+Github tutorial  [link](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
