@@ -51,6 +51,8 @@ The Rokwire Code of Conduct governs this project and everyone participating in i
 
 #### [Governance](https://github.com/rokwire/rokwire-community/wiki/Governance)
 
+#### [Programming Languages](https://github.com/rokwire/rokwire-community/wiki/Programming-Tutorials)  
+
 <p align="center">
   <img width="40%" height="40%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/rokwire-logo.png"><BR>
 </p>
