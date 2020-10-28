@@ -1,0 +1,19 @@
+### Front-end (Apps)
+__Flutter__  
+Write your first Flutter App (Flutter)   [link](https://flutter.dev/docs/get-started/codelab)
+Beginner’s Guide to Cross-platform Apps (Educative)   [link](https://www.educative.io/blog/flutter-tutorial)
+How to learn Flutter (FreeCodeCamp)   [link](https://www.freecodecamp.org/news/how-to-learn-flutter-in-2020/)
+
+__Dart__  
+Dart programming Tutorial (YouTube)   [link](YouTube): www.youtube.com/watchv=Ej_Pcr4uC2Q
+Learn Dart (Educative)    [link](https://www.educative.io/courses/learn-dart-first-step-to-flutter)
+
+### Back-end (building block)
+__Golang__  
+Getting Started with Go   [link](https://golang.org/doc/tutorial/getting-started)  
+Getting Started with Golang (Educative)   [link](https://www.educative.io/blog/golang-tutorial)    
+Go By Example   [link](https://gobyexample.com/)  
+
+__Python__
+Hello, Python (Kaggle)   [link](https://www.kaggle.com/learn/python)
+Beginner’s Python Tutorial (Wikibooks)   [link](https://en.wikibooks.org/wiki/A_Beginner%27s_Python_Tutorial)
