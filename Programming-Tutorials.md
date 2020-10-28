@@ -1,12 +1,12 @@
 ### Front-end (Apps)
 __Flutter__  
-Write your first Flutter App (Flutter)   [link](https://flutter.dev/docs/get-started/codelab)
-Beginner’s Guide to Cross-platform Apps (Educative)   [link](https://www.educative.io/blog/flutter-tutorial)
-How to learn Flutter (FreeCodeCamp)   [link](https://www.freecodecamp.org/news/how-to-learn-flutter-in-2020/)
+Write your first Flutter App (Flutter)   [link](https://flutter.dev/docs/get-started/codelab)  
+Beginner’s Guide to Cross-platform Apps (Educative)   [link](https://www.educative.io/blog/flutter-tutorial)  
+How to learn Flutter (FreeCodeCamp)   [link](https://www.freecodecamp.org/news/how-to-learn-flutter-in-2020/)  
 
 __Dart__  
-Dart programming Tutorial (YouTube)   [link](YouTube): www.youtube.com/watchv=Ej_Pcr4uC2Q
-Learn Dart (Educative)    [link](https://www.educative.io/courses/learn-dart-first-step-to-flutter)
+Dart programming Tutorial (YouTube)   [link](https://www.youtube.com/watchv=Ej_Pcr4uC2Q)  
+Learn Dart (Educative)    [link](https://www.educative.io/courses/learn-dart-first-step-to-flutter)  
 
 ### Back-end (building block)
 __Golang__  
