@@ -53,6 +53,8 @@ The Rokwire Code of Conduct governs this project and everyone participating in i
 
 #### [Programming Languages](https://github.com/rokwire/rokwire-community/wiki/Programming-Tutorials)  
 
+#### Requirements for developing Safer Illinois [link](https://github.com/rokwire/safer-illinois-app/blob/develop/README.md)
+
 <p align="center">
   <img width="40%" height="40%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/rokwire-logo.png"><BR>
 </p>
