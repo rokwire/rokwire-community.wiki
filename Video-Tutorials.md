@@ -8,8 +8,8 @@ Our video tutorial series in now live! Want to contribute, but need to know how?
 | How to Address Issues	  |	  [link](https://drive.google.com/file/d/1el4U-7px-0RvAKPkWZZZ1gXHGR9VX7lb/view?usp=sharing)         |         
 | Modeling Rokwire's Potential Using Simulations |	[link](https://drive.google.com/file/d/1JQkw_iudzVU1C12qph3lY7rbu3fJXKco/view?usp=sharing)  |
 | Outro to Rokwire Community  |	     [link](https://drive.google.com/file/d/1UZFYh7XPLRks4ktpjnzF00wexgG6HZmB/view?usp=sharing)   |
-| Issues and Project Boards   |      [link](https://drive.google.com/drive/u/2/folders/1ieeL2ebrnqlqwiu3eEukWpPakX138kGd)   |
-| How to Make a Pull Request  |      [link](https://drive.google.com/drive/u/2/folders/1ieeL2ebrnqlqwiu3eEukWpPakX138kGd)   |
+| Issues and Project Boards   |      [link](https://drive.google.com/file/d/1MDMc0BiObuTpNHzcUKfyh6zK181F_Z0a/view?usp=sharing)   |
+| How to Make a Pull Request  |      [link](https://drive.google.com/file/d/1z226LVzu3LT7eyJayA5NHPoLW1ApOVEg/view?usp=sharing)   |
 | How to use Markdown         |	     [link](https://drive.google.com/file/d/1mKbYd16AANyrtStH_ycaXv_ET7ZtXrv2/view?usp=sharing)   |
 | Version Control for Distributed Working  | 	     [link](https://drive.google.com/file/d/1Osadhait3MGDohFjVUDhyWRU6kYXFE9f/view?usp=sharing) |
 
