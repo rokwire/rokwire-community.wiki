@@ -19,6 +19,8 @@ Are you already part of the Rokwire initiative? Then read our [internal contribu
 
 ### [Video Tutorials to Get You Started](https://github.com/rokwire/rokwire-community/wiki/Video-Tutorials)
 
+Check out our video tutorials! Get an in-depth perspective on community resources, how to make the most out of open-source tools, uncovering the potential of Rokwire, and more.
+
 ### Educational Opportunities
 
 If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/) and our forthcoming participation in [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code). Are you a student at the University of Illinois Urbana-Champaign? Learn about a Rokwire course we are planning for Spring 2021! (details to come).
