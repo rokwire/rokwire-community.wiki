@@ -1,1 +1,1 @@
-## Safer Illinois. 
+Check out the latest version of the Safer Illinois App on [Google Play](https://play.google.com/store/apps/details?id=edu.illinois.covid&hl=en_US&gl=US) or the [App Store](https://apps.apple.com/us/app/safer-illinois/id1524691383)
