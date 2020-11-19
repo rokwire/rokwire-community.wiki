@@ -4,3 +4,14 @@
 </p>
 
 Github pull request tutorial  [link](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
+
+### Special Instructions for Rokwire Github:
+When making a pull request, please complete a [pull request template](https://raw.githubusercontent.com/rokwire/safer-illinois-app/develop/.github/pull_request_template.md). This will allow you to comment on your pull request more effectively.
+
+Please sign a [Contributor's License Agreement (CLA)](https://rokwire.org/wp-content/uploads/2020/09/Rokwire_CLA.pdf) if:
+
+you are not an employee of the University of Illinois whose official duties include contributing to the Rokwire software AND
+
+you are not paid by the Rokwire project.
+
+Consult the [Contributor Guidelines](https://github.com/rokwire/safer-illinois-app/blob/develop/CONTRIBUTING.md) for more details.
