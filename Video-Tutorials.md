@@ -12,5 +12,5 @@ Our video tutorial series in now live! Want to contribute, but need to know how?
 | How to Make a Pull Request  |      [link](https://drive.google.com/file/d/1z226LVzu3LT7eyJayA5NHPoLW1ApOVEg/view?usp=sharing)   |
 | How to use Markdown         |	     [link](https://drive.google.com/file/d/1mKbYd16AANyrtStH_ycaXv_ET7ZtXrv2/view?usp=sharing)   |
 | Version Control for Distributed Working  | 	     [link](https://drive.google.com/file/d/1Osadhait3MGDohFjVUDhyWRU6kYXFE9f/view?usp=sharing) |
-| Open-source Ethos.      |        [link](https://drive.google.com/file/d/1KYy0MKUOLo_RzvKFGpfKpYzuravNam75/view?usp=sharing)     |
+| Open-source Ethos       |        [link](https://drive.google.com/file/d/1KYy0MKUOLo_RzvKFGpfKpYzuravNam75/view?usp=sharing)     |
 
