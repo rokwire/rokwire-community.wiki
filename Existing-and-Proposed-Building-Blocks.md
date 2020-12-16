@@ -8,6 +8,7 @@
 | Images                                       |  Oct 2019     |  Inabyte   | Events        | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
 | Logging                                      |  Oct 2019     |  NCSA      | Foundation    | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
 | Profile                                      |  Oct 2019     |  NCSA      | Foundation    | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
+| Health                                       |  Aug 2020     | Inabyte/NCSA | Safer         | Repo [link](https://github.com/rokwire/health-building-block) |
 | Sports                                       |  Oct 2019     |  Inabyte   | Athletics     |    |
 | Events Manager - Super Events Enhancement    |  Jan 2020     |  NCSA      | Events        |    |
 | Talent Server                                |  Jan 2020     |  Inabyte   | Foundation    |    |
