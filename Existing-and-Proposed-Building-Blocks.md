@@ -1,7 +1,7 @@
 ### Existing Building Blocks
 
-| Building Block Name                          | Release Date  | Developer  | Theme         |    |
-|----------------------------------------------|---------------|------------|---------------|----|
+| Building Block Name                          | Release Date  | Developer  | Theme         | Development Tool  |
+|----------------------------------------------|---------------|------------|---------------|-------------------|
 | App Configuration                            |  Oct 2019     |  NCSA      | Foundation    | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
 | Authentication                               |  Oct 2019     |  NCSA      | Foundation    | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
 | Events                                       |  Oct 2019     |  NCSA      | Events        | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
