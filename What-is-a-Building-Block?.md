@@ -33,6 +33,10 @@ Your only limitations are as follows:
 
 * all building blocks must exist in every instance of the Rokwire platform.  
 
+#### How to get experimenting and developing with Rokwire Building Blocks
+
+Check out our API! [link](https://github.com/rokwire/rokwire-building-blocks-api/blob/develop/appconfigservice/README.md)
+
 #### More information about Building Blocks
   
 [Existing and Proposed Building Blocks](https://github.com/rokwire/rokwire-community/wiki/Existing-and-Proposed-Building-Blocks), [Rokwire Dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary)
