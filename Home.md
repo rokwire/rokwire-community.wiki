@@ -61,4 +61,4 @@ The Rokwire Code of Conduct governs this project and everyone participating in i
 
 #### Requirements for developing Safer Illinois [link](https://github.com/rokwire/safer-illinois-app/blob/develop/README.md)
 
-#### Rokwire dictionary (including an introduction to Rokwire) [link]()
+#### Rokwire dictionary (including an introduction to Rokwire) [link](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary)
