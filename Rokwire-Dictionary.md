@@ -1,4 +1,20 @@
 <p align="center">
+  <img width="40%" height="40%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/rokwire-logo.png"><BR>
+</p>
+
+### [What is Rokwire and What Can it Do?](https://github.com/rokwire/rokwire-community/wiki/What-is-Rokwire-and-What-Can-it-Do%3F)
+
+### [How does Rokwire work?](https://github.com/rokwire/rokwire-community/wiki/How-does-Rokwire-work%3F)
+
+### [What is a Building Block?](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F)
+
+### [What are Capabilities and Talents?](https://github.com/rokwire/rokwire-community/wiki/What-are-Capabilities-and-Talents%3F)
+
+### What are Existing Applications Built Using Rokwire?  
+
+[Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
+
+<p align="center">
   <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/Rokwire-diagram.png"><BR>
   There are also building blocks within the App side of Rokwire. These provide functionality to multiple talents.  Identified app building blocks are: Authentication, logging, notification
 </p>
