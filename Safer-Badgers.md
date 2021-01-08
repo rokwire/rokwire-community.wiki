@@ -1,0 +1,1 @@
+Check out the latest version of the Safer Badgers App on the [App Store](https://t.co/4Z0UmhD2NR?amp=1).
