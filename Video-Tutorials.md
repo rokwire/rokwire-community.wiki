@@ -23,14 +23,7 @@ Need to learn more about the typical Rokwire app? Then take a look at these 8-10
 
 Looking to contribute on an open paper or documentation? Do you need to get up to speed on collaborative document writing? Learn how to work with Atom, a document editor for text, Markdown, HTML, and more! We use [Atom](https://atom.io/) as our standard in the community -- learn more with the video tutorials below.
 
-
 |                     Video Title                         |                             View it now!                         |
+|---------------------------------------------------------|------------------------------------------------------------------|
 |  Atom Tutorial: Installing Packages and Markdown to pdf |        [link](https://youtu.be/hrY3k99WIDI)                      |
 |  Atom Tutorial: Markdown to HTML                        |        [link](https://youtu.be/1Ikr_tyTpZc)                      |
-
-
-
-
-
-
-
