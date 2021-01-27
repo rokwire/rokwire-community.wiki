@@ -14,7 +14,7 @@ Our video tutorial series in now live! Want to contribute, but need to know how?
 | Version Control for Distributed Working  | 	     [link](https://www.youtube.com/watch?v=NlIt_tBEOEE&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=1) |
 | Open-source Ethos       |        [link](https://www.youtube.com/watch?v=r4nCmCojOcg&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=2)     |
 
-
+Need to learn more about the typical Rokwire app? Then take a look at these 8-10 minute videos on the Illinois App, Safer Illinois, and the Safer Badgers apps. Learn more about these apps and get a demonstration of how the Rokwire app handles data.
 
 |                     Video Title                         |                             View it now!                         |
 |---------------------------------------------------------|------------------------------------------------------------------|
@@ -23,6 +23,10 @@ Our video tutorial series in now live! Want to contribute, but need to know how?
 
 Looking to contribute on an open paper or documentation? Do you need to get up to speed on collaborative document writing? Learn how to work with Atom, a document editor for text, Markdown, HTML, and more! We use [Atom](https://atom.io/) as our standard in the community -- learn more with the video tutorials below.
 
+
 |                     Video Title                         |                             View it now!                         |
 |  Atom Tutorial: Installing Packages and Markdown to pdf |        [link](https://youtu.be/hrY3k99WIDI)                      |
 |  Atom Tutorial: Markdown to HTML                        |        [link](https://youtu.be/1Ikr_tyTpZc)                      |
+
+
+
