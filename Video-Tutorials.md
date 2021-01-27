@@ -1,4 +1,4 @@
-Our video tutorial series in now live! Want to contribute, but need to know how? Is there a topic or concept that is preventing you from fully understanding Rokwire and its potential?  Our video series might help. Click on the __link__ to find out more.
+Our video tutorial series in now live! Want to contribute, but need to know how? Is there a topic or concept that is preventing you from fully understanding Rokwire and its potential?  Our video series might help. Click on the appropriate link in the table below to find out more.
 
 |   Video title           |     View it now!    |
 |-------------------------|---------------------|
