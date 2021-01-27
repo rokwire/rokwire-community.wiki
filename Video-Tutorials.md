@@ -14,9 +14,15 @@ Our video tutorial series in now live! Want to contribute, but need to know how?
 | Version Control for Distributed Working  | 	     [link](https://www.youtube.com/watch?v=NlIt_tBEOEE&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=1) |
 | Open-source Ethos       |        [link](https://www.youtube.com/watch?v=r4nCmCojOcg&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=2)     |
 
+
+
 |                     Video Title                         |                             View it now!                         |
 |---------------------------------------------------------|------------------------------------------------------------------|
 |  8-minute Tour of Safer Illinois and Safer Badgers      |        [link](https://www.youtube.com/watch?v=qOCZmCoRaUA)       |
 |  10-minute Tour of the Illinois App                     |        [link](https://www.youtube.com/watch?v=VerlwsW2FS0&t=6s)  |
+
+Looking to contribute on an open paper or documentation? Do you need to get up to speed on collaborative document writing? Learn how to work with Atom, a document editor for text, Markdown, HTML, and more! We use [Atom](https://atom.io/) as our standard in the community -- learn more with the video tutorials below.
+
+|                     Video Title                         |                             View it now!                         |
 |  Atom Tutorial: Installing Packages and Markdown to pdf |        [link](https://youtu.be/hrY3k99WIDI)                      |
 |  Atom Tutorial: Markdown to HTML                        |        [link](https://youtu.be/1Ikr_tyTpZc)                      |
