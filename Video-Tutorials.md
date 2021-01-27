@@ -16,4 +16,7 @@ Our video tutorial series in now live! Want to contribute, but need to know how?
 
 |                     Video Title                         |                             View it now!                         |
 |---------------------------------------------------------|------------------------------------------------------------------|
-|  8-minute Tutorial on Safer Illinois and Safer Badgers  |        [link](https://www.youtube.com/watch?v=qOCZmCoRaUA)       |
+|  8-minute Tour of Safer Illinois and Safer Badgers      |        [link](https://www.youtube.com/watch?v=qOCZmCoRaUA)       |
+|  10-minute Tour of the Illinois App                     |        [link](https://www.youtube.com/watch?v=VerlwsW2FS0&t=6s)  |
+|  Atom Tutorial: Installing Packages and Markdown to pdf |        [link](https://youtu.be/hrY3k99WIDI)                      |
+|  Atom Tutorial: Markdown to HTML                        |        [link](https://youtu.be/1Ikr_tyTpZc)                      |
