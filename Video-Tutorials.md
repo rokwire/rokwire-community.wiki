@@ -14,3 +14,6 @@ Our video tutorial series in now live! Want to contribute, but need to know how?
 | Version Control for Distributed Working  | 	     [link](https://www.youtube.com/watch?v=NlIt_tBEOEE&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=1) |
 | Open-source Ethos       |        [link](https://www.youtube.com/watch?v=r4nCmCojOcg&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=2)     |
 
+|                     Video Title                         |                             View it now!                         |
+|---------------------------------------------------------|------------------------------------------------------------------|
+|  8-minute Tutorial on Safer Illinois and Safer Badgers  |        [link](https://www.youtube.com/watch?v=qOCZmCoRaUA)       |
