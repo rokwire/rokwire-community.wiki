@@ -1,1 +1,5 @@
-Projects for [Google Summer of Code](https://summerofcode.withgoogle.com/), Summer 2021 coming soon!
+### Projects for [Google Summer of Code](https://summerofcode.withgoogle.com/):
+
+### Project 2021.1: Creation of Interactive Hello World Applications for Open-source Contributors
+
+You will support the Rokwire Community of mobile developers by creating Hello World applications. Rokwire is an open-source platform for developing mobile applications that enable smart communities. Existing applications include the Illinois App (campus app for the University of Illinois Urbana-Champaign) and Safer (a public health and COVID management app). These apps will allow potential contributors to create their own capabilities and talents for incorporation into a customized smart community mobile app. Capabilities and talents build atop the Rokwire building blocks, which enable users to have a customized, privacy-assured experience. Your efforts will also help to facilitate adoption of the Rokwire platform, serve to establish a set of community standards, and participate in educational opportunities related to open-source.  
