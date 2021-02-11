@@ -1,5 +1,5 @@
 ### [Version 2.0, January 2004](http://www.apache.org/licenses/LICENSE-2.0)  
-Please follow our [attribution standard](https://github.com/rokwire/rokwire-community/wiki/Attribution-Standard), which requests that all attributions be made visible to the app user.
+Please follow our [attribution standard](https://github.com/rokwire/rokwire-community/wiki/Attribution-Standard), which requests that all attributions be made visible to the app user on a splash page or otherwise prominently in the user interface.
 
 ## TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
