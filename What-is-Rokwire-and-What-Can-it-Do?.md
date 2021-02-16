@@ -7,8 +7,6 @@ Rokwire can aggregate information and enable coordination for a wide range of fu
 ## What is the difference between the Rokwire platform, initiative, and community?
 Rokwire is a mobile software platform, an Initiative, and an open-source Community. Rokwire (the mobile software platform) is an open-source set of building blocks and data connectors that can be assembled into mobile apps that enable smart communities. Customized functions developed in the form of capabilities and talents can be developed atop this platform and result in customizable interfaces. 
 
-The Rokwire Initiative is also known as the University of Illinois Smart Connected Communities Initiative. The smart communities initiative is a way to think about broader implications of Rokwire platform adoption. This includes enabling research related to Survey Design, Human-computer Interaction, Computer Science, and interdisciplinary studies.  
+The Rokwire Initiative is also known as the University of Illinois Smart Healthy Communities Initiative. The smart communities initiative is a way to think about broader implications of Rokwire platform adoption. This includes enabling research related to Survey Design, Human-computer Interaction, Computer Science, and interdisciplinary studies.  
 
-The Rokwire Community is the open-source community that serves contributors interested in developing on top of the Rokwire platform. The 
-Community also works with people interested in contributing to the Rokwire initiative and enabling research related to both the platform and initiative.  
-
+The Rokwire Community is the open-source community that serves contributors interested in developing on top of the Rokwire platform. The Community also works with people interested in contributing to the Rokwire initiative and enabling research related to both the platform and initiative. 
