@@ -1,5 +1,5 @@
-## Enabled By
 <P>
+     <B>Enabled By</B>
      <IMG SRC="https://rokwirecommunity.web.illinois.edu/logo.png">
 http://rokwire.org
 </P>
