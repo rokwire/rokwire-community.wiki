@@ -1,8 +1,10 @@
+<CENTER>
 <P>
    <B>Enabled By</B>
    <IMG SRC="https://rokwirecommunity.web.illinois.edu/logo.png"><BR>
-   <CENTER>http://rokwire.org</CENTER>
+   <B>http://rokwire.org</B>
 </P> 
+</CENTER>
 <BR><BR>
 <P>
 <H2>NOTES</H2><BR>
