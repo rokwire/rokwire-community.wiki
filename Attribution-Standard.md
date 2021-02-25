@@ -1,10 +1,10 @@
-<p style = "color:black;font-size:24px;">
+<p style = "color:black;font-size:48px;">
    <B>Enabled By</B>
 </p>
 <p>
    <IMG SRC="https://rokwirecommunity.web.illinois.edu/logo.png"><BR>
 </p>
-<p style = "color:black;font-size:24px;">
+<p style = "color:black;font-size:48px;">
    <B>http://rokwire.org</B>
 </p> 
 <BR><BR>
