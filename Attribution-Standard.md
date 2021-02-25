@@ -1,7 +1,7 @@
 <P>
-     <B>Enabled By</B>
+     <H2><B>Enabled By</B></H2>
      <IMG SRC="https://rokwirecommunity.web.illinois.edu/logo.png">
-http://rokwire.org
+<CENTER>http://rokwire.org</CENTER>
 </P>
 
 __NOTES__:
