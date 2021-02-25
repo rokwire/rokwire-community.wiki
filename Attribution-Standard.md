@@ -1,4 +1,4 @@
-<P>
+<P style = "color:black;font-size:24px;">
    <B>Enabled By</B>
    <IMG SRC="https://rokwirecommunity.web.illinois.edu/logo.png"><BR>
    <B>http://rokwire.org</B>
