@@ -7,4 +7,4 @@
 <P>
 <H2>NOTES</H2><BR>
 </P>
-The [Apache 2.0 license](https://github.com/rokwire/rokwire-community/wiki/Apache-license) is vague with respect to attribution. Therefore, we request that you follow our attribution standard: the attribution "Enabled by [Rokwire logo]" (as shown above) be made visible to the app user on a splash page or otherwise prominently in the user interface.
+The <A HREF="https://github.com/rokwire/rokwire-community/wiki/Apache-license">Apache 2.0 license</A> is vague with respect to attribution. Therefore, we request that you follow our attribution standard: the attribution "Enabled by [Rokwire logo] URL" (as shown above) be made visible to the app user on a splash page or otherwise prominently in the user interface.
