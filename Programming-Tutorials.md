@@ -1,5 +1,7 @@
 ### Github (contributing code)
-How to issue a pull request (Rokwire Community)   [link](https://github.com/rokwire/rokwire-community/wiki/Pull-Request-Tutorial)
+How to issue a pull request (Rokwire Community)   [link](https://github.com/rokwire/rokwire-community/wiki/Pull-Request-Tutorial)  
+Branching in Git (Free Code Camp) [link](https://www.freecodecamp.org/news/how-to-use-branches-in-git/)    
+Git tutorials and training (Atlassian) [link](https://www.atlassian.com/git/tutorials)   
 
 ### Front-end (Apps)
 __Flutter__   
