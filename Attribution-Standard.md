@@ -1,12 +1,6 @@
-<p style = "color:black;font-size:48px;">
-   <B>Enabled By</B>
-</p>
 <p>
-   <IMG SRC="https://rokwirecommunity.web.illinois.edu/logo.png"><BR>
+   <IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/enabled-by-rokwire.png"><BR>
 </p>
-<p style = "color:black;font-size:48px;">
-   <B>http://rokwire.org</B>
-</p> 
 <BR><BR>
 <p>
 <H2>NOTES</H2><BR>
