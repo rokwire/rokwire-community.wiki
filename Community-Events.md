@@ -1,7 +1,7 @@
 We have many community events held throughout the year. Check out the [events page](https://rokwirecommunity.web.illinois.edu/events.html) on the [Rokwire Community Website](https://rokwirecommunity.web.illinois.edu/) for current events and a calendar. Events include:
 
 * Publications Interest Group.  
-Join our Publication Interest Group (Tuesdays @ 1pm on [Jitsi](http://meet.jit.si/RokwireC)).
+Join our Publication Interest Group (Wednesdays @ 1pm on [Jitsi](http://meet.jit.si/RokwireC)).
 
 * Slack check-ins.
 Join our [community Slack team](https://launchpass.com/rokwirecommunity/) for more information.
