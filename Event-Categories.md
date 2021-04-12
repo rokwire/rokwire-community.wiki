@@ -8,8 +8,7 @@ __App Message:__ a message sent from the platform to the application which is a 
 
 __Career Development:__ Events related to the career development for students, faculty, or staff.  This could include items like career fairs, interview preparation, continuing education, certification preparation or testing.  
 
-__Category:__ A category is a predefined grouping which is common between the platform and the app.  Categories may contain sub-categories.  
-Entertainment - Activities that are primarily intended to amuse, or provide enjoyment to participants.  This may include plays, concerts, comedy events, movies, etc.   
+__Category:__ A category is a predefined grouping which is common between the platform and the app.  Categories may contain sub-categories such as: Entertainment (activities primarily intended to amuse, or provide enjoyment to participants. May include plays, concerts, comedy events, and movies).   
 
 __Community:__ Events with a significant community engagement element.  
 
