@@ -1,4 +1,4 @@
-### Projects for [Google Summer of Code](https://summerofcode.withgoogle.com/)   
+### Project Catalogue for Student Contributors
 Creation of Interactive Applications for the Open-source Contributors Community
 
 ### Project 2021.1   
