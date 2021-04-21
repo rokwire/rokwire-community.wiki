@@ -1,5 +1,7 @@
-The API Ecosystem is the layer which will provide the customization between the platform and the local or cloud resources. Each instance of Rokwire will require integration work at this layer to leverage localized data and resources. Thanks to Mary Stevens for the technical drawing
+The Rokwire API is a RESTful architecture. Our API Ecosystem exists as a layer that provides customization between the platform and resources located either locally or in the cloud. Each instance of Rokwire will require integration work at this layer to leverage localized data and other resources. Thanks to Mary Stevens for the technical drawing.
 
 <p align=center>
-     <IMG SRC = "https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/Rokwire-Ecosystem.pdf">
+     <IMG SRC = "https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/API-ecosystem.png">
 </p>
+
+The building block API is [accessible via Swagger](https://api.rokwire.illinois.edu/docs/).
