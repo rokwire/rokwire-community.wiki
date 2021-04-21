@@ -1,5 +1,3 @@
-## Version 1.0  
-
 This document provides general guidance related to categories of common events in Rokwire. All developers should abide by these agreed upon descriptions for all user input events.  
 
 __Academic:__ Events that relate to the academic mission of the university.  This may include items such as colloquia, talks, dates related to the academic calendar, enrichment activities tied to academic performance of students or professional activities of academics.  
