@@ -4,4 +4,4 @@ The Rokwire API is a RESTful architecture. Our API Ecosystem exists as a layer t
      <IMG SRC = "https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/API-ecosystem.png">
 </p>
 
-The building block API is [accessible via Swagger](https://api.rokwire.illinois.edu/docs/).
+APIs for the _Authentication_, _Events_, _Profile_, _Logging_, _Health_, _Talent_, and _App Configuration_ building blocks are [accessible via Swagger](https://api.rokwire.illinois.edu/docs/).
