@@ -10,4 +10,4 @@ Capabilities can be either open- or closed-source. All closed-source capabilitie
 
 
 ## Submitting Capabilities
-Once you have developed your capability, please submit to the Rokwire Community using our [packager interface](---).
+Once you have developed your capability, please submit to the Rokwire Community using our [packager interface](https://github.com/rokwire/rokwire-community/wiki/Contributions-Packager).
