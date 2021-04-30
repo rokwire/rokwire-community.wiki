@@ -8,11 +8,11 @@
 
 ### [What is a Building Block?](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F)
 
-### [What are Capabilities and Talents?](https://github.com/rokwire/rokwire-community/wiki/What-are-Capabilities-and-Talents%3F)
+### [How to Develop Capabilities](https://github.com/rokwire/rokwire-community/wiki/How-to-Develop-Capabilities)
 
 ### What are Existing Applications Built Using Rokwire?  
 
-[Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois)
+[Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois), [Rokmetro (many third party apps based off of _Illinois_ and _Safer_)](https://www.rokmetro.com/)
 
 <p align="center">
   <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/Rokwire-diagram.png"><BR>
