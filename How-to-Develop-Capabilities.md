@@ -29,5 +29,5 @@ Capabilities can be either open- or closed-source. All closed-source capabilitie
 ## Developing Talents on top of Capabilities
 Once you have developed a capability, you will need to develop talents to allow for customization of the user interface. A basic definition of a talent can be found in the [Rokwire dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary). Talents allow for people to interact with your capability in various ways depending on their needs, from voice to touch to extended reality (XR). The basic talent in the Illinois app is a touch screen menu, but could involve localization for different languages or alternative presentations in different modalities.
 
-## Submitting Capabilities
-Once you have developed your capability, please submit to the Rokwire Community using our [packager interface](https://github.com/rokwire/rokwire-community/wiki/Contributions-Packager).
+## Submitting Capabilities and Talents
+Once you have developed your capability, please submit to the Rokwire Community using our [packager interface](https://github.com/rokwire/rokwire-community/wiki/Contributions-Packager). Talents can also be submitted for review to prevent duplication of efforts and backwards incompatibility.
