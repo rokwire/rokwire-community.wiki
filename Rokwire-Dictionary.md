@@ -24,15 +24,15 @@ Details of Building Block properties is discussed in [What is a building block](
 A review of Building Blocks, Capabilities, and Talents is discussed in [How does Rokwire work](https://github.com/rokwire/rokwire-community/wiki/How-does-Rokwire-work%3F)?
 
 <p align="center">
-  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png"><BR>
-  <A HREF="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/systems-diagram.png">Click to enlarge</A>.
+  <img width="55%" height="55%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/API-ecosystem.png"><BR>
+  <A HREF="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/API-ecosystem.png">Click to enlarge</A>.
 </p>
 
 ## Dictionary (alphabetized):
 __Backend:__ The Backend is the preferred terminology when referring to building block code, capability code and the infrastructure for a rokwire instance.  This is distinct from the user device, the app running on the device.  
 Ecosystem:  The platform is part of the Rokwire ecosystem, the ecosystem would also include external relations with vendors, data sources, partnerships, etc.  
 
-__Capability:__  are components that are built in the Rokwire system to provide users with some new ability (e.g. Housing and meal selection, Engineering Open House event and promotions, Sport news feeds for athletic events on campus, ...), leveraging the provided building blocks in order to simplify the creation of that ability.  Capabilities will typically be provided by 3rd parties for very specific instance/community needs. Each Capability has a version for tracking changes. Each capability includes at least one Talent.  
+__Capability:__  components that are built in the Rokwire system to provide users with some new ability (e.g. Housing and meal selection, Engineering Open House event and promotions, Sport news feeds for athletic events on campus, ...), leveraging the provided building blocks in order to simplify the creation of that ability.  Capabilities will typically be provided by 3rd parties for very specific instance/community needs. Each Capability has a version for tracking changes. Each capability includes at least one Talent.  
 
 __Events Manager Building block:__ A web application that will be used to fetch events from various existing calendars (both organizational and non-organizational), view fetched events, filter events / calendars for ensuring data quality, and populate Rokwire platform database with events after quality checks. This will also be used to update or delete existing events in the Rokwire platform database. Events manager will use the Events Building Block API to communicate with the Rokwire platform database. This application will be used by administrators who will be managing events data that flows into the Rokwire platform database.  It will include a web interface for approvers to go live in the system. 
 
