@@ -1,10 +1,21 @@
 ## Capability definition
-
-More to come!
+A basic definition of a capability can be found in the [Rokwire dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary). Capabilities provide new abilities to a Rokwire powered app. A single capability is built upon a building block, or hosted via external web application. However, a capability can have multiple types of user interfaces based on user preferences. In short, capabilities allow you to be in control of your own experience! The relationship between building blocks, capabilities, and talents can be found in following diagram:
 
 <p align=center>
-<img src = "">
+<img src = "https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/high-level-architecture.png">
 </p>
+
+Here is a table of present and future building blocks:
+
+|--------------------------|--------------------|-------------------|
+|    Capability            |     Contributor    |   Dependency      |  
+|   Dining/Meal Plan       |     Internal       |   Web service     |
+|   Laundry                |     Internal       |   Web service     | 
+|   Financial Transactions |     Internal       |   Web service     |
+|   Converge               |     Alchemy/NCSA   |   Building Block  |
+|   iClicker               |     Proposed       |   Building Block  |
+|   MTD Scheduler          |     Proposed       |   Building Block  |
+
 
 Capabilities can be either open- or closed-source. All closed-source capabilities must undergo a cursory community review. An example of a Rokwire capability is the [Converge engine](https://www.converge-engine.com/), which is a recommender system that can operate on top of multiple building blocks.
 
