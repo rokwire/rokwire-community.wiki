@@ -9,9 +9,9 @@
 | Logging                                      |  Oct 2019     |  NCSA      | Foundation    | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
 | Profile                                      |  Oct 2019     |  NCSA      | Foundation    | API [link](https://github.com/rokwire/rokwire-building-blocks-api)  |
 | Health                                       |  Aug 2020     | Inabyte/NCSA | Safer         | Repo [link](https://github.com/rokwire/health-building-block) |
+| Talent Chooser                               |  Jan 2020     |  Inabyte   | Foundation    | Repo [link](https://github.com/rokwire/talent-chooser-building-block)   |
 | Sports                                       |  Oct 2019     |  Inabyte   | Athletics     |    |
 | Events Manager - Super Events Enhancement    |  Jan 2020     |  NCSA      | Events        |    |
-| Talent Server                                |  Jan 2020     |  Inabyte   | Foundation    |    |
 | Polling/Survey                               |  Jan 2020     |  Inabyte   | Groups        |    |
 | Transportation                               |  Jan 2020     |  Inabyte   | Transportation|    |   
 | Groups                                       |  Aug 2020     |  Inabyte   | Groups        |    |
