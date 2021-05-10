@@ -1,4 +1,4 @@
-In Rokwire, we deal with both personal identifiable information (PII) and non-PII data. For that reason, it is imperative to understand the rules and developing community standards around data management.  
+How do you go about managing data with an eye towards privacy? In Rokwire, we deal with both personal identifiable information (PII) and non-PII data. For that reason, it is imperative to understand the rules and developing community standards around data management.  
 
 Data Management [Wikipedia](https://en.wikipedia.org/wiki/Data_management)
 
