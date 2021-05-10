@@ -10,6 +10,8 @@
 
 ### [How to Develop Capabilities](https://github.com/rokwire/rokwire-community/wiki/How-to-Develop-Capabilities)
 
+### [How to Manage Data with an Eye Towards Privacy](https://github.com/rokwire/rokwire-community/wiki/Personal-Identifiable-Information-(PII))
+
 ### What are Existing Applications Built Using Rokwire?  
 
 [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois), [Rokmetro (many third party apps based off of _Illinois_ and _Safer_)](https://www.rokmetro.com/)
