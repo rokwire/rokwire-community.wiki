@@ -12,6 +12,8 @@
 
 ### [How to Manage Data with an Eye Towards Privacy](https://github.com/rokwire/rokwire-community/wiki/Personal-Identifiable-Information-(PII))
 
+### [What are Events and Event Categories?](https://github.com/rokwire/rokwire-community/wiki/Event-Categories)
+
 ### What are Existing Applications Built Using Rokwire?  
 
 [Illinois App](https://github.com/rokwire/rokwire-community/wiki/Illinois-App), [Safer Illinois](https://github.com/rokwire/rokwire-community/wiki/Safer-Illinois), [Rokmetro (many third party apps based off of _Illinois_ and _Safer_)](https://www.rokmetro.com/)
