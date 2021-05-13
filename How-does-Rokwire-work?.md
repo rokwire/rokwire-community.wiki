@@ -6,10 +6,12 @@ __Capabilities__ are functional attributes of building blocks that allow buildin
 
 __Talents__ are instances of capabilities as implemented in a specific application. This allows for the customization of capabilities that a diverse community of users require.  
 
+__Event Categories__ are events that occur in response to user inputs.
+
 Capabilities are built up from collections of building blocks, so most building blocks have to interoperate with other building blocks. Wherever that is true, it is important that the interfaces to a building block are published and reasonably stable. Additional code and business logic specific to the capability are also included.  Capabilities do not have to be open source.  
 
 <p align="center">
   <img width="50%" height="50%" src="https://github.com/rokwire/rokwire-community/raw/master/Media%20Assets/Rokwire-diagram.png"><BR>
 </p>
 
-See also: [Rokwire Dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary), [Existing and Proposed Building Blocks](https://github.com/rokwire/rokwire-community/wiki/Existing-and-Proposed-Building-Blocks), [What is a Building Block?](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F), [What are Capabilities and Talents?](https://github.com/rokwire/rokwire-community/wiki/What-are-Capabilities-and-Talents%3F)
+See also: [Rokwire Dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary), [Existing and Proposed Building Blocks](https://github.com/rokwire/rokwire-community/wiki/Existing-and-Proposed-Building-Blocks), [What is a Building Block?](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F), [What are Capabilities and Talents?](https://github.com/rokwire/rokwire-community/wiki/What-are-Capabilities-and-Talents%3F), [Event Categories](https://github.com/rokwire/rokwire-community/wiki/Event-Categories)
