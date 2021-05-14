@@ -34,3 +34,6 @@ Python editors   [link](https://wiki.python.org/moin/PythonEditors)
 
 Hello, Python (Kaggle)   [link](https://www.kaggle.com/learn/python)   
 Beginner’s Python Tutorial (Wikibooks)   [link](https://en.wikibooks.org/wiki/A_Beginner%27s_Python_Tutorial)   
+
+__Working with Input Data__
+Working with JSON Data in Python   [link](https://realpython.com/python-json/)
