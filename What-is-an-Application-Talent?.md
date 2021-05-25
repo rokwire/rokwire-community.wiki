@@ -1,1 +1,2 @@
-Coming soon!
+What is a talent in an application based on Rokwire? It is important to distinguish [capabilities](https://github.com/rokwire/rokwire-community/wiki/How-to-Develop-Capabilities) from talents. As a middle-tier component of the Rokwire platform, capabilities utilize one or more existing [building blocks](https://github.com/rokwire/rokwire-community/wiki/What-is-a-Building-Block%3F) to provide a new ability to the platform. This ability is presented through a Talent, which is a customized UI component. 
+
