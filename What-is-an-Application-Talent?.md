@@ -5,6 +5,3 @@ While talents can be both native to the app and web-based, each talent should be
 There are two other specifications to follow. The first is that each talent must map to a single capability so that talents may not be recycled for different capabilities. Secondly, talents may be multimodal to accommodate accessibility concerns and enable rich experiences.
 
 
-A Talent maps to one and only one capability.  Multiple interfaces (i.e voice, API, web) may be available.
-
-
