@@ -1,0 +1,1 @@
+View the latest version of the Rokwire Community [Open-source Handbook](https://figshare.com/articles/preprint/Open-source_Standards_Tutorial/14502045).
