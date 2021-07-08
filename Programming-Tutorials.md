@@ -38,7 +38,7 @@ Beginner’s Python Tutorial (Wikibooks)   [link](https://en.wikibooks.org/wiki/
 __Working with Input Data__    
 Working with JSON Data in Python   [link](https://realpython.com/python-json/)
 
-__Working with Docker Containers__
+__Working with Docker Containers__     
 Docker For Beginners: From Docker Desktop to Deployment (59m)   [link](https://www.youtube.com/watch?v=i7ABlHngi1Q)
 
 Learn Docker in 12 Minutes (12m)   [link](https://www.youtube.com/watch?v=YFl2mCHdv24)
