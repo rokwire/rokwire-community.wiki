@@ -39,8 +39,6 @@ __Working with Input Data__
 Working with JSON Data in Python   [link](https://realpython.com/python-json/)
 
 __Working with Docker Containers__     
-Docker For Beginners: From Docker Desktop to Deployment (59m)   [link](https://www.youtube.com/watch?v=i7ABlHngi1Q)
-
-Learn Docker in 12 Minutes (12m)   [link](https://www.youtube.com/watch?v=YFl2mCHdv24)
-
-Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers (2h, 10m)   [link](https://www.youtube.com/watch?v=fqMOX6JJhGo)
+Docker For Beginners: From Docker Desktop to Deployment (59m)   [link](https://www.youtube.com/watch?v=i7ABlHngi1Q)    
+Learn Docker in 12 Minutes (12m)   [link](https://www.youtube.com/watch?v=YFl2mCHdv24)   
+Docker Tutorial for Beginners - A Full DevOps Course on How to Run Applications in Containers (2h, 10m)   [link](https://www.youtube.com/watch?v=fqMOX6JJhGo)   
