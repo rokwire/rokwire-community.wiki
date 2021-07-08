@@ -17,14 +17,12 @@ How to learn Flutter (FreeCodeCamp)   [link](https://www.freecodecamp.org/news/h
 
 __Dart__   
 Dart SDK Download   [link](https://dart.dev/get-dart)  
-
 Dart programming Tutorial (YouTube)   [link](https://www.youtube.com/watchv=Ej_Pcr4uC2Q)  
 Learn Dart (Educative)    [link](https://www.educative.io/courses/learn-dart-first-step-to-flutter)  
 
 ### Back-end (building block)
 __Golang__   
 Go libraries   [link](https://golang.org/pkg/)   
-
 Getting Started with Go   [link](https://golang.org/doc/tutorial/getting-started)  
 Getting Started with Golang (Educative)   [link](https://www.educative.io/blog/golang-tutorial)    
 Go By Example   [link](https://gobyexample.com/)  
