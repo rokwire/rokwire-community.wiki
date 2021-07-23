@@ -33,6 +33,12 @@ Your only limitations are as follows:
 
 * all building blocks must exist in every instance of the Rokwire platform.  
 
+Here is an example of a typical building block in the [Rokwire Ecosystem](https://github.com/rokwire/rokwire-community/wiki/API-Ecosystem-Diagram)
+
+<P align=center>
+<IMG height = 40% width = 40% SRC = "https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/BB-example.png">
+</P>
+
 #### How to get experimenting and developing with Rokwire Building Blocks
 
 Check out our API! [link](https://github.com/rokwire/rokwire-building-blocks-api/blob/develop/appconfigservice/README.md)
