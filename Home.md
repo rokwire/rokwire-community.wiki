@@ -5,7 +5,7 @@
 
 Rokwire Community is ready to engage with you! This Wiki will guide you through the basic terminology of the Rokwire platform, in addition to the things you will need to be a successful contributor to this community! 
 
-Check out the [Rokwire Community on the web](https://rokwirecommunity.web.illinois.edu/) for more information about upcoming events, educational resources, publications, and more! Consult our [code of conduct](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Community-Code-of-Conduct) to get up to speed on our rules for Community contribution.
+Check out the [Rokwire Community on the web](https://rokwire.org/welcome-to-the-rokwire-community/) for more information about upcoming events, educational resources, publications, and more! Consult our [code of conduct](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Community-Code-of-Conduct) to get up to speed on our rules for Community contribution.
 
 Are you already part of the Rokwire initiative? Then read our [internal contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/Internal-Contributor-Guidelines). Are you new to Rokwire? Read our [external contributor guidelines](https://github.com/rokwire/rokwire-community/wiki/External-Contributor-Guidelines). Everyone should read about our [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles) and [attribution standard](https://github.com/rokwire/rokwire-community/wiki/Attribution-Standard)!
 
