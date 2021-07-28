@@ -25,7 +25,7 @@ Check out our video tutorials! Get an in-depth perspective on community resource
 
 ### Educational Opportunities
 
-If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/) and our forthcoming participation in [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code). Are you a student at the University of Illinois Urbana-Champaign? Learn about a Rokwire course we are planning for Spring 2021! (details to come).
+If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/) and our forthcoming participation in [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code). Stay tuned for more educational opportunities, including training, Hackathons, and for-credit courses
 
 ### How Can I Contribute?  
 
@@ -46,7 +46,7 @@ We are excited that you may be interested in contributing code to the Rokwire Pl
 #### [License](https://github.com/rokwire/rokwire-community/wiki/Licensing). 
 You will need to sign the [Rokwire Contributors License Agreement (CLA)](https://rokwire.org/wp-content/uploads/2020/09/Rokwire_CLA.pdf) before we can accept your code contributions. Any contributor who is not an employee of the University of Illinois whose official duties include contributing to the Rokwire software, or who is not paid by the Rokwire project, needs to sign the CLA before their contribution can be accepted.
 
-Please complete and sign the CLA and then scan and email a pdf file of the CLA to [rokwire@illinois.edu](mailto:rokwire@illinois.edu) or [balicea@illinois.edu](mailto:rokwire@illinois.edu). If necessary, you can send an original signed agreement to Rokwire, University of Illinois, 331 Grainger Engineering Library, 1301 W. Springfield Avenue, MC-274, Urbana, Illinois 61801.  
+Please complete and sign the CLA and then scan and email a pdf file of the CLA to [rokwire@illinois.edu](mailto:rokwire@illinois.edu) or [rokwire-open-source@mx.illinois.edu](mailto:rokwire-open-source@mx.illinois.edu). If necessary, you can send an original signed agreement to Rokwire, University of Illinois, 331 Grainger Engineering Library, 1301 W. Springfield Avenue, MC-274, Urbana, Illinois 61801.  
 
 Rokwire is governed under terms of the [Apache license (Version 2.0)](https://github.com/rokwire/rokwire-community/wiki/Apache-license) and applications are subject to the [Terms of Service (ToS)](https://github.com/rokwire/rokwire-community/wiki/Terms-of-Service-(ToS))
 
