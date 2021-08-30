@@ -53,6 +53,14 @@ Rokwire is governed under terms of the [Apache license (Version 2.0)](https://gi
 #### [Code of Conduct](https://github.com/rokwire/rokwire-community/wiki/Code-of-Conduct). 
 The Rokwire Code of Conduct governs this project and everyone participating in it. By participating in this project, we expect you to uphold this code. Please report unacceptable behavior to [rokwire@illinois.edu](mailto:rokwire@illinois.edu) or [balicea@illinois.edu](mailto:rokwire@illinois.edu).
 
+#### How to Get Programming Started With Rokwire
+The best way to get started with Rokwire is to clone or fork our [Building Blocks API](https://github.com/rokwire/rokwire-building-blocks-api) repository on Github. This repository includes a [README](https://github.com/rokwire/rokwire-building-blocks-api/blob/develop/README.md) with instructions on how to get started. For more advanced users, we host an [interactive documentation system on Swagger](https://api.rokwire.illinois.edu/docs/) that works with an API Authentication key. Please contact our Community Manager ([rokwire-open-source@mx.illinois.edu](mailto:rokwire-open-source@mx.illinois.edu)) for more information.
+
+The API will allow potential contributors to work with the Rokwire building blocks and create application-related things on top of them, such as [capabilities]() and [talents](https://github.com/rokwire/rokwire-community/wiki/What-is-an-Application-Talent%3F). In the future, we will make contributing to Rokwire easier through a [Contributions Packager](https://github.com/rokwire/rokwire-community/wiki/Contributions-Packager) and a Developer's [Sandbox]().
+
+#### How to Get Started Building With Rokwire
+If you are interested in 
+
 #### [Welcome to Open-Source!](https://github.com/rokwire/rokwire-community/blob/master/Presentations/Welcome-to-Open_Source.md)
 
 #### [Open Source Community Guiding Principles](https://github.com/rokwire/rokwire-community/wiki/Open-Source-Community-Guiding-Principles)
