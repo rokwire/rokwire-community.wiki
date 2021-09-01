@@ -1,0 +1,1 @@
+The STRAT Lab is an outgrowth of the [Smart, Healthy Communities](https://github.com/rokwire/rokwire-community/wiki/Smart,-Healthy-Communities-Initiative) Initiative. STRAT Lab activities involve collaborative design and other consultation, and operates in collaboration with the [Siebel Center for Design](https://designcenter.illinois.edu/) (UIUC).
