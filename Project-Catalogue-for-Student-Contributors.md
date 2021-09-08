@@ -1,4 +1,5 @@
-## Project Catalogue for Student Contributors
+## Project Catalogue
+[Contact us](mailto:rokwire-open-source@mx.illinois.edu) for more information.
 
 ### iSchool Practicum Project for 2021-22
 
