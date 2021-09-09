@@ -8,6 +8,8 @@ Instructions for making a bug report or feature requesting the Github GUI:
   <img width= 50% height= 50% src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/new-issue-button.png">
 </p>
 
+* fill out a [bug report](https://github.com/rokwire/test-permissions-repo/issues/new?assignees=&labels=&template=bug_report.md&title=) if you want to report a specific, reproducible malfunction in one of the Rokwire apps (e.g. Safer Illinois, Illinois App).
+
 * the title of your issue should include [BUG], [FEATURE], or [ACCESSIBILITY] as appropriate (template will populate according to the type of report you select).
 
 <p align="center">
