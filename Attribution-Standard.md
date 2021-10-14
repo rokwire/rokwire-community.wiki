@@ -1,12 +1,12 @@
-<p>
+<p align="center">
    <IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/attribution-standard-white-October-2021.png"><BR>
 Attribution logo on white background
 </p>
-<p>
+<p align="center">
    <IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/attribution-standard-black-October-2021.png"><BR>
 Attribution logo on black background
 </p>
-<p "align=center">
+<p align="center">
    <IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/attribution-standard-in-splash-page-context.png"><BR>
 Attribution logo in context (app splash page)
 </p>
