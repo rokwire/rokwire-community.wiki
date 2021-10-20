@@ -6,6 +6,7 @@ Git tutorials and training (Atlassian) [link](https://www.atlassian.com/git/tuto
 ### Writing Documentation
 Swagger UI   [link](https://idratherbewriting.com/learnapidoc/pubapis_swagger.html)       
 Markdown tutorial (Rokwire Community)   [link](https://github.com/rokwire/rokwire-community/wiki/Markdown-tutorial)
+Atom tutorials (Rokwire Community) [Markdown to pdf](https://www.youtube.com/watch?v=hrY3k99WIDI), [Markdown to HTML](https://www.youtube.com/watch?v=1Ikr_tyTpZc)
 
 ### Front-end (Apps)
 __Flutter__   
