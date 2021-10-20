@@ -1,3 +1,6 @@
+### Version-control in Git
+How to use version-control in Git   [link](https://www.youtube.com/watch?v=NlIt_tBEOEE)
+
 ### Github (contributing code)
 How to issue a pull request (Rokwire Community)   [link](https://github.com/rokwire/rokwire-community/wiki/Pull-Request-Tutorial)  
 Branching in Git (Free Code Camp) [link](https://www.freecodecamp.org/news/how-to-use-branches-in-git/)    
@@ -6,7 +9,7 @@ Git tutorials and training (Atlassian) [link](https://www.atlassian.com/git/tuto
 ### Writing Documentation
 Swagger UI   [link](https://idratherbewriting.com/learnapidoc/pubapis_swagger.html)       
 Markdown tutorial (Rokwire Community)   [link](https://github.com/rokwire/rokwire-community/wiki/Markdown-tutorial)     
-Atom tutorials (Rokwire Community) [Markdown to pdf](https://www.youtube.com/watch?v=hrY3k99WIDI), [Markdown to HTML](https://www.youtube.com/watch?v=1Ikr_tyTpZc)
+Atom tutorials (Rokwire Community)   [Markdown to pdf](https://www.youtube.com/watch?v=hrY3k99WIDI), [Markdown to HTML](https://www.youtube.com/watch?v=1Ikr_tyTpZc)
 
 ### Front-end (Apps)
 __Flutter__   
