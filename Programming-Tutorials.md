@@ -1,4 +1,4 @@
-### Version-control in Git
+### Git Version-control
 How to use version-control in Git   [link](https://www.youtube.com/watch?v=NlIt_tBEOEE)
 
 ### Github (contributing code)
