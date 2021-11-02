@@ -25,7 +25,7 @@ Check out our video tutorials! Get an in-depth perspective on community resource
 
 ### Educational Opportunities
 
-If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/) and our forthcoming participation in [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code). Stay tuned for more educational opportunities, including training, Hackathons, and for-credit courses
+If you would like to participate in Rokwire-related educational opportunities, learn more about our [badge (microcredential) system](https://www.badgelist.com/Rokwire-Community/). Our student project include internships with the UIUC iSchool and possible [Google Summer of Code](https://github.com/rokwire/rokwire-community/wiki/Google-Summer-of-Code) sponsorship. Stay tuned for more educational opportunities, including special events, training, Hackathons, and for-credit courses.
 
 ### How Can I Contribute?  
 
