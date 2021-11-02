@@ -10,12 +10,12 @@ Github pull request tutorial  [Github blog post](https://docs.github.com/en/free
 
 __Base repository:__ the place where your branch or fork originated.
 <P>
-<IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/base-repo.png">
+<IMG height = 50% width = 50% SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/repo-base.png">
 </P>
 
 __Head repository:__ the place where you have made your changes (fork, branch).
 <P>
-<IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/head-repo.png">
+<IMG height = 50% width = 50% SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/head-repo.png">
 </P>
 
 ### Special Instructions for Rokwire Github:
