@@ -1,4 +1,4 @@
-Lecture 1: 
+## Lecture 1: 
 "Open-source Campus", Bradly Alicea (October 6).
 [YouTube](https://youtu.be/2Afd5Vflm-4)
 
