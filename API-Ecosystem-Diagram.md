@@ -8,4 +8,4 @@ The [building block API](https://github.com/rokwire/rokwire-building-blocks-api)
      <IMG SRC = "https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/API-ecosystem.png">
 </p>
 
-APIs for the _Authentication_, _Events_, _Profile_, _Logging_, _Health_, _Talent_, and _App Configuration_ building blocks are [accessible via Swagger](https://api.rokwire.illinois.edu/docs/).
+Documentation for setting up and running the App Config service is [accessible via Swagger](https://api.rokwire.illinois.edu/docs/).
