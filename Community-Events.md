@@ -3,6 +3,9 @@ We have many community events held throughout the year. Check out the [events pa
 * Publications Interest Group.  
 Join our Publication Interest Group (Wednesdays @ 1pm on [Jitsi](http://meet.jit.si/RokwireC)).
 
+* Rokwire Lecture Series.
+A [series of weekly or biweekly lectures](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Lecture-Series) on topics relevant to Rokwire, Smart, Healthy Communities, and mobile computing.
+
 * Slack check-ins.
 Join our [community Slack team](https://launchpass.com/rokwirecommunity/) for more information.
 
