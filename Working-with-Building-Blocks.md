@@ -5,12 +5,13 @@ Building Blocks API [link](https://github.com/rokwire/rokwire-building-blocks-ap
 Swagger docs available for App Config Building Block [link](https://api.rokwire.illinois.edu/docs/)    
 
 ## Building Blocks in the API
-| Building Block Name                          | Location          |
+| Building Block* Name                          | Location          |
 |----------------------------------------------|-------------------|
 | App Config                                   | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/appconfigservice)  |
 | Authentication                               | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/authservice)  |
 | Events                                       | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/eventservice)  |
-| Example*                                     | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/auth-middleware-test-svc)  |
+| Example**                                    | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/auth-middleware-test-svc)  |
 | Logging                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/loggingservice)  |
 | Profile                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/profileservice)  |
-* example utilizing Auth Middleman library [link](example building block that uses the Auth Middleware Library)
+* Core authentication building block support in Rokwire 3.0.
+** example utilizing Auth Middleman library [link](example building block that uses the Auth Middleware Library).
