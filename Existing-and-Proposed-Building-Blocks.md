@@ -1,4 +1,5 @@
 ### Building Blocks Included in the API
+Now with Core Building Block Authetication Support
 
 | Building Block Name                          | Release Date  | Developer  | Theme         | Development Tool  |
 |----------------------------------------------|---------------|------------|---------------|-------------------|
