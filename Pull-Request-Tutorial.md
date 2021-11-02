@@ -8,13 +8,13 @@ Github pull request tutorial  [Github blog post](https://docs.github.com/en/free
 
 ### Head vs. Fork Repositories
 
-__Base repository:__ the place where your branch or fork originated.
-<P>
+__Base repository:__ the place where your branch or fork originated. Click to enlarge image.
+<P align="center">
 <IMG height = 50% width = 50% SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/repo-base.png">
 </P>
 
-__Head repository:__ the place where you have made your changes (fork, branch).
-<P>
+__Head repository:__ the place where you have made your changes (fork, branch). Click to enlarge image.
+<P align="center">
 <IMG height = 50% width = 50% SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/head-repo.png">
 </P>
 
