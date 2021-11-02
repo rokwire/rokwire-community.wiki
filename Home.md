@@ -33,7 +33,7 @@ You can become a contributor to the Rokwire community through a number of channe
 
 The most traditional type of contribution is in the form of computer code (building blocks and apps). This includes reporting bugs, requesting features/enhancements, and contributing code. If you are an advanced developer looking to innovate, you should search for existing issues and [pull requests](https://github.com/rokwire/rokwire-community/wiki/Pull-Requests) in the various [Rokwire GitHub repositories](https://github.com/rokwire/) to see if what you are planning to contribute is already under discussion.  
 
-Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you and receiving your contribution!   
+Other types of contributions are also welcome, from conceptual advances to attending community events, and from participation in community discussions to writing and editing. We look forward to hearing and learning from you (and receiving your contribution)!   
 
 <p align="center">
   <img width="8%" height="8%" src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/community_build.png"><BR>
