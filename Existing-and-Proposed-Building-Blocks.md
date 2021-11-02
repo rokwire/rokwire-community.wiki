@@ -28,9 +28,4 @@
 | Profile                                      |  Oct 2019     |  NCSA        | Foundation    |
 | Talent Chooser                               |  Jan 2020     |  Inabyte     | Foundation    | 
 | App Configuration                            |  Oct 2019     |  NCSA        | Foundation    | 
-| Health                                       |  Aug 2020     | Inabyte/NCSA | Safer       | 
-
-| Building Block Name                          | Release Date  | Developer  | Theme         |
-|----------------------------------------------|---------------|------------|---------------|
-| Profile                                      |  Oct 2019     |  NCSA      | Foundation    | 
-| Talent Chooser                               |  Jan 2020     |  Inabyte   | Foundation    | 
+| Health                                       |  Aug 2020     | Inabyte/NCSA | Safer         | 
