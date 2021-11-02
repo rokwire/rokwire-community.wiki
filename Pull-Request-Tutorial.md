@@ -3,7 +3,20 @@
 <BR><A HREF="https://confluence.atlassian.com/bitbucketserver/using-forks-in-bitbucket-server-776639958.html">Image source</A>
 </p>
 
+### Overview Tutorials
 Github pull request tutorial  [Github blog post](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)  |  [Rokwire Community video](https://www.youtube.com/watch?v=eJowtDUaPnk&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=10)
+
+### Head vs. Fork Repositories
+
+__Base repository:__ the place where your branch or fork originated.
+<P>
+<IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/base-repo.png">
+</P>
+
+__Head repository:__ the place where you have made your changes (fork, branch).
+<P>
+<IMG SRC="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/head-repo.png">
+</P>
 
 ### Special Instructions for Rokwire Github:
 When making a pull request, please complete a [pull request template](https://raw.githubusercontent.com/rokwire/safer-illinois-app/develop/.github/pull_request_template.md). This will allow you to comment on your pull request more effectively.
