@@ -1,7 +1,7 @@
-## Building Blocks in the API
 Building Blocks API [link](https://github.com/rokwire/rokwire-building-blocks-api)  
 Swagger docs available for App Config Building Block [link](https://api.rokwire.illinois.edu/docs/)    
 
+## Building Blocks in the API
 | Building Block Name                          | Location          |
 |----------------------------------------------|-------------------|
 | App Config                                   | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/appconfigservice)  |
