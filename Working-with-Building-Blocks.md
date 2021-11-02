@@ -1,4 +1,7 @@
+## We have an API for working with Building Blocks
 Building Blocks API [link](https://github.com/rokwire/rokwire-building-blocks-api)  
+
+## Technical Docs for Building Block API
 Swagger docs available for App Config Building Block [link](https://api.rokwire.illinois.edu/docs/)    
 
 ## Building Blocks in the API
