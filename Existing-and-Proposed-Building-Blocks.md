@@ -1,5 +1,4 @@
 ### Building Blocks Included in the API
-Now with Core Building Block Authetication Support
 
 | Building Block Name                          | Release Date  | Developer  | Theme         | Development Tool  |
 |----------------------------------------------|---------------|------------|---------------|-------------------|
@@ -12,7 +11,7 @@ Now with Core Building Block Authetication Support
 
 | Building Block Name                          | Release Date  | Developer  | Theme         | Development Tool  |
 |----------------------------------------------|---------------|------------|---------------|-------------------|
-| Core                                         |  Nov 2021     |  Inabyte   | Foundation    |    |
+| Core                                         |  TBA.         |  Inabyte   | Foundation    |    |
 | Events Manager - Super Events Enhancement    |  Jan 2020     |  NCSA      | Events        | Repo [link](https://github.com/rokwire/events-manager)   |
 | Sports                                       |  Oct 2019     |  Inabyte   | Athletics     |    |
 | Polling/Survey                               |  Jan 2020     |  Inabyte   | Groups        |    |
