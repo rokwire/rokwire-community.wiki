@@ -24,3 +24,6 @@ Each repository will have at least one maintainer who will be responsible for re
 
 ## Documentation
 Currently, most of the developer documentation is available as READMEs in the code repositories. We describe the various API endpoints using the OpenAPI specification. The Rokwire Platform API documentation is available for your reference at https://api.rokwire.illinois.edu/docs/.
+
+## Talent Creation
+More to come.
