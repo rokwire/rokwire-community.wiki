@@ -39,7 +39,7 @@ For basic developer documentation, please consult the READMEs in each code repos
 ## Talent Creation
 More to come.
 
-## Video Resources
+## Video and Wiki Resources
 How to Address Issues [YouTube video](https://www.youtube.com/watch?v=NaWnxbCf_d8&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=11)   
 
 Issues and Project Boards [YouTube videos](https://www.youtube.com/watch?v=NaWnxbCf_d8&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=11)   
