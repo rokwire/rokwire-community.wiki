@@ -1,5 +1,14 @@
 ## Development Workflow: Getting Started
 
+[Get Started](#Get-started-by-creating-issues)   
+[Development Workflow: Working with the Code](#development-workflow-working-with-the-code)  
+
+
+[Technical Support and Assistance](#Technical-Support-and-Assistance)   
+[Version History](#Version-History)    
+[Licensing and Attribution](#Licensing-and-Attribution)    
+[Acknowledgments](#Acknowledgments)
+
 ### Create a GitHub account, if you don’t already have one.
 To make a contribution to what is hosted at the Rokwire Github organization, you will have to [create a Github account](https://www.wikihow.com/Create-an-Account-on-GitHub). You do not need to use your University credentials nor authorization to participate. Once you do this, you can contribute to the [Illinois App discussion board](https://github.com/rokwire/rokwire-community/discussions), issue a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) to a public repository, or work on an instance of the Illinois App.
 
