@@ -1,10 +1,14 @@
 ## Development Workflow
+
 ### Create a GitHub account, if you don’t already have one.
-Start the development workflow either by creating a new issue or by starting from an already existing issue in the repository. As previously discussed, an issue can be either a bug report or a feature request. When creating a new GitHub issue, please make sure to include as many details as possible. 
+To make a contribution to what is hosted at the Rokwire Github organization, you will have to [create a Github account](https://www.wikihow.com/Create-an-Account-on-GitHub). You do not need to use your University credentials nor authorization to participate. Once you do this, you can contribute to the [Illinois App discussion board](https://github.com/rokwire/rokwire-community/discussions), issue a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) to a public repository, or work on an instance of the Illinois App.
 
-If starting from an existing GitHub issue, please make sure that you understand it clearly, and if not, please share your questions/comments in the issue to get things clarified before you start writing code. 
+### Get started by creating issues.
+When you want to push your work to a repository, or simple interact with the development team, you will want to use [Github issues](https://docs.github.com/en/issues). This is an essential part of the _development workflow_. Use our [issue templates](https://github.com/rokwire/illinois-app/issues/new/choose) to address one of several types of issue: [accessibility report](https://github.com/rokwire/illinois-app/issues/new?assignees=pmarkhennessy&labels=&template=accessibility-report.md&title=%5BACCESSIBILITY%5D), [usability report](https://github.com/rokwire/illinois-app/issues/new?assignees=pmarkhennessy&labels=&template=usability-report.md&title=%5BUSABILITY%5D), [bug report](https://github.com/rokwire/illinois-app/issues/new?assignees=pmarkhennessy&labels=Type%3A+Bug&template=bug_report.md&title=%5BBUG%5D+), [security vulnerability](https://github.com/rokwire/illinois-app/security/policy), and [feature request](https://github.com/rokwire/illinois-app/issues/new?assignees=pmarkhennessy&labels=Type%3A+Feature+Request&template=feature_request.md&title=%5BFEATURE%5D+). 
 
-When working on a new feature request, it will be a good idea to have discussions with the Rokwire Open Source community through GitHub issues, before starting design and development.
+Start the development workflow either by creating a new issue using these templates or by adding to an existing issue in the repository. When creating a new GitHub issue, please make sure to include as many details as possible. The templates will prompt you and help the development team better understand your request.
+
+If you are adding to an existing GitHub issue, please make sure that you understand the issue clearly. If the description and discussion are not clear, please share your questions/comments in the issue to get things clarified before you start writing code. You are also encouraged to get in touch with the creator of the issue you are addressing, or the [Open-source Community Manager](mailto:rokwire-open-source@mx.illinois.edu).
 
 ### Create a fork of the repository and clone it to your development machine.
 Check out the develop branch.
