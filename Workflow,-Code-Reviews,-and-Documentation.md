@@ -1,4 +1,4 @@
-## Development Workflow
+## Development Workflow: Getting Started
 
 ### Create a GitHub account, if you don’t already have one.
 To make a contribution to what is hosted at the Rokwire Github organization, you will have to [create a Github account](https://www.wikihow.com/Create-an-Account-on-GitHub). You do not need to use your University credentials nor authorization to participate. Once you do this, you can contribute to the [Illinois App discussion board](https://github.com/rokwire/rokwire-community/discussions), issue a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) to a public repository, or work on an instance of the Illinois App.
@@ -10,16 +10,23 @@ Start the development workflow either by creating a new issue using these templa
 
 If you are adding to an existing GitHub issue, please make sure that you understand the issue clearly. If the description and discussion are not clear, please share your questions/comments in the issue to get things clarified before you start writing code. You are also encouraged to get in touch with the creator of the issue you are addressing, or the [Open-source Community Manager](mailto:rokwire-open-source@mx.illinois.edu).
 
-### Create a fork of the repository and clone it to your development machine.
-Check out the develop branch.
-Create a feature or bugfix branch depending on the issue that you are trying to resolve. Please use the following naming convention for naming branches: <feature|bugfix>/<GitHub issue number>-<short description separated by hyphens>. For example, feature/201-add-support-for-kubernetes  
+## Development Workflow: Working with the Code
+
+### Forking and Cloning a Local Instance.
+To make any changes to the code base, you will need to fork the repository to which you are interested in contributing. If you would like to develop a local instance, you will want to clone that fork to your local machine, and then fetch the updated contents of this clone when you want to push your fork back to Rokwire in the form of a pull request. To work with a clone on your local machine, you will need to install an Integrated Development Environment (IDE) for iOS (xCode) or Android (Android Studio), as well as the latest version of the [Flutter Development Environment](https://flutter.dev/docs/get-started/install).
+
+### Working with branches on your repository fork
+In some cases you might want to work directly from the repository fork, but not make changes to the main Development fork. This is good for proposing fixes to bugs that need to be vetted by the development team before inclusion in the current development version. In such cases, you will want to create a branch corresponding to the type of issue you are trying to resolve. 
+
+Please use the following naming convention for naming branches: <feature(type)>/<GitHub issue number followed by a short description, all spaces occupied by hyphens>. An example of this would be: feature/201-add-support-for-kubernetes. 
 
 ### Implement the new feature or bugfix on your branch
 From your branch in the forked repository, make a pull request against the develop branch in the root repository. Please follow the instructions in the pull request template. Please link your pull request to the GitHub issue that you are trying to implement or fix. Please see the relevant GitHub documentation on this.
 
-When the pull request is created, the code repository maintainer(s) gets added as reviewers automatically. Work with the maintainer(s) to get your change reviewed. The maintainer(s) may also invite other experts or developers as reviewers.
+## Development Workflow: Submitting to a Rokwire repository
+When a pull request is created, the code repository maintainer(s) gets added as reviewers automatically. Work with the maintainer(s) to get your change reviewed. The maintainer(s) may also invite other experts or developers as reviewers.
 After your pull request is reviewed and approved by the maintainer(s), it will be merged to the develop branch using a squash commit.
-After merging your branch to the remote develop branch, pull the latest code from the remote repository to your fork repository to view your change in your development environment.
+After merging your branch to the remote develop branch, pull the latest code from the remote repository to your fork repository to view your change in your development environment. 
 
 At this point, you may want to delete your feature/bugfix branch in your fork repository.
 
@@ -27,7 +34,14 @@ At this point, you may want to delete your feature/bugfix branch in your fork re
 Each repository will have at least one maintainer who will be responsible for reviewing the incoming pull request. In certain situations, other contributors may also be brought in as reviewers by the maintainer. After a pull request gets successfully reviewed, the incoming branch is merged to the develop branch. To keep the commit history clean, we will try to squash the commits into a single commit for each merge onto the develop branch. 
 
 ## Documentation
-Currently, most of the developer documentation is available as READMEs in the code repositories. We describe the various API endpoints using the OpenAPI specification. The Rokwire Platform API documentation is available for your reference at https://api.rokwire.illinois.edu/docs/.
+For basic developer documentation, please consult the READMEs in each code repository. Our [Community Wiki](https://github.com/rokwire/rokwire-community/wiki) also provides basic terminology, processes and procedures, and other supplemental reference materials that might be useful. If you are working with our [Building Blocks API](https://github.com/rokwire/rokwire-building-blocks-api), we describe the various API endpoints using the OpenAPI specification. The Rokwire Platform API documentation is available via [Swagger](https://api.rokwire.illinois.edu/docs/).
 
 ## Talent Creation
 More to come.
+
+## Video Resources
+How to Address Issues [YouTube video](https://www.youtube.com/watch?v=NaWnxbCf_d8&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=11)   
+
+Issues and Project Boards [YouTube videos](https://www.youtube.com/watch?v=NaWnxbCf_d8&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=11)   
+
+What is an Application Talent? [Wiki stub](https://github.com/rokwire/rokwire-community/wiki/What-is-an-Application-Talent%3F)   
