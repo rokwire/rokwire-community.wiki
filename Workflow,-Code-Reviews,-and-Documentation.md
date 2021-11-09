@@ -53,3 +53,5 @@ How to Address Issues [YouTube video](https://www.youtube.com/watch?v=NaWnxbCf_d
 Issues and Project Boards [YouTube videos](https://www.youtube.com/watch?v=NaWnxbCf_d8&list=PLfOmoVklxmn32Rg5K0MS-qgQCS5sQTg0U&index=11)   
 
 What is an Application Talent? [Wiki stub](https://github.com/rokwire/rokwire-community/wiki/What-is-an-Application-Talent%3F)   
+
+How to Align Files for a Code Review [Wiki stub](https://github.com/rokwire/rokwire-community/wiki/How-to-Align-Files-for-a-Code-Review)
