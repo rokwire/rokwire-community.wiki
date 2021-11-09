@@ -54,4 +54,4 @@ Issues and Project Boards [YouTube videos](https://www.youtube.com/watch?v=NaWnx
 
 What is an Application Talent? [Wiki stub](https://github.com/rokwire/rokwire-community/wiki/What-is-an-Application-Talent%3F)   
 
-How to Align Files for a Code Review [Wiki stub](https://github.com/rokwire/rokwire-community/wiki/How-to-Align-Files-for-a-Code-Review)
+How to Align Files for a Code Review [Wiki stub](https://github.com/rokwire/rokwire-community/wiki/How-to-Align-Files-and-Conduct-a-Code-Review)
