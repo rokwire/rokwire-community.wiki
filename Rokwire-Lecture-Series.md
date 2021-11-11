@@ -1,5 +1,5 @@
 ## Lecture 1: 
-"Open-source Campus", Bradly Alicea (October 6).
+"Open-source Campus", Dr. Bradly Alicea (October 6).
 [YouTube](https://youtu.be/2Afd5Vflm-4)
 
 Abstract:
@@ -29,3 +29,22 @@ There’s been a lot of talk about "the network edge" — but what does that rea
 
 This session will review Verizon’s 5G Edge infrastructure that enables developers to deploy compute resources topologically closer to users than ever before via AWS Wavelength Zones. In this talk, we will explore how enterprises are leveraging Verizon 5G Edge today through common architecture patterns and practical solutions for workload distribution, edge discovery, and more.  
 
+
+## Lecture 5:
+"Data Trusts: a solution to our mass data collection discontent?", Angela Risius (November 3). [YouTube](https://www.youtube.com/watch?v=_L1IZty0Glo)
+
+Abstract:
+Mass data collection problems result in collective harms and private benefits thanks to the power imbalance between data-collecting companies and their users. Data trusts, a subcategory of data commons, provide independent, fiduciary stewardship of data to solve this problem. In this talk, we will be going over the problems of mass data collection, key elements of data trusts, their connection to data privacy, and some current real-life implementations of this innovation.
+
+In terms of potential future directions, data trusts have far-reaching implications on collective decision-making and acting on collectively produced data. By the end of the lecture, participants will have a clearer idea of what problems a data trust can solve and even ways they could design their own data trust from the key elements.
+
+
+## Lecture 6:
+"Designing Conversational AI to Provide Guidance on Skill Training", Dr. Yun Huang (November 10). [YouTube](https://www.youtube.com/watch?v=kdw3nYukt9o)
+
+Abstract:
+Chatbots are a promising technology for delivering services for multiple applications and across many domains. Specifically, prior studies have shown that chatbots have the potential to coach users who are learning new and different skills. However, several limitations of chatbot-based approaches remain. People may become disengaged from using chatbot-guided systems and fail to follow the related guidance. 
+
+In this talk, I will introduce our research on designing and evaluating conversational AI that delivers guidance for people practicing journaling skills. I will present a series of studies on novel chatbot designs that improve human-chatbot interaction, users’ perceived engagement and trust, and the long-term effects of using chatbots for practicing new skills. 
+
+Our findings show that users engage more effectively when chatbots incorporate human experts’ guidance, even though users could perceive higher pressure and feel less motivated to continue the practices voluntarily. Our work also suggests reciprocity can occur in human-chatbot interaction, i.e., when a chatbot self-discloses more like a human, users also disclose their feelings and thoughts more deeply to the chatbot with more trust.
