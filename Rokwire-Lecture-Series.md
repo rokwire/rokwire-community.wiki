@@ -50,3 +50,9 @@ Chatbots are a promising technology for delivering services for multiple applica
 In this talk, I will introduce our research on designing and evaluating conversational AI that delivers guidance for people practicing journaling skills. I will present a series of studies on novel chatbot designs that improve human-chatbot interaction, users’ perceived engagement and trust, and the long-term effects of using chatbots for practicing new skills. 
 
 Our findings show that users engage more effectively when chatbots incorporate human experts’ guidance, even though users could perceive higher pressure and feel less motivated to continue the practices voluntarily. Our work also suggests reciprocity can occur in human-chatbot interaction, i.e., when a chatbot self-discloses more like a human, users also disclose their feelings and thoughts more deeply to the chatbot with more trust.
+
+## Lecture #7: 
+"Social Science Research and the Rokwire Platform", Dr. Peter Ondish (November 17). [YouTube](https://youtu.be/RlVIu1qnOnk)
+
+Abstract:   
+The proposed talk outlines the vision and goals of a partnership between the Rokwire group and the Center for Social and Behavioral Science (CSBS). CSBS will collaborate with Rokwire to a) lead and b) support tech-engaged external research proposals by serving as ambassador to over 200 social-behavioral science faculty, as well as connecting researchers to key community partners. Second, CSBS will drive process-centric Rokwire research to make campus smarter, healthier, and more sustainable. Third, the CSBS will help transition Rokwire into a powerful research vehicle for the University of Illinois’ social-behavioral scientists. Fourth, the CSBS will provide Rokwire with SBS-based evaluation and measurement expertise to evaluate and measure key topics for Rokwire, such as attitudes towards technology, student health and wellness, academic success, and life readiness.
