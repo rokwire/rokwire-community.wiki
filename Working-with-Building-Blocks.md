@@ -4,7 +4,7 @@ Building Blocks API [link](https://github.com/rokwire/rokwire-building-blocks-ap
 ## Technical Docs for Building Block API
 Swagger docs available for App Config Building Block [link](https://api.rokwire.illinois.edu/docs/)    
 
-## Building Blocks in the API
+## Building Blocks (API with link)
 | Building Block Name                          | Location          |
 |----------------------------------------------|-------------------|
 | App Config                                   | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/appconfigservice)  |
@@ -13,6 +13,11 @@ Swagger docs available for App Config Building Block [link](https://api.rokwire.
 | Example**                                    | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/auth-middleware-test-svc)  |
 | Logging                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/loggingservice)  |
 | Profile                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/profileservice)  |
+| Sports                                       |   |
+| Polling                                      |   |
+| Location                                     |   |
+| Groups                                       |   |
+| Core                                         |   |
 
 Core authentication building block support in Rokwire 3.0.  
 
