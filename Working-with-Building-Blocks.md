@@ -13,5 +13,5 @@ Swagger docs available for App Config Building Block [link](https://api.rokwire.
 | Example**                                    | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/auth-middleware-test-svc)  |
 | Logging                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/loggingservice)  |
 | Profile                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/profileservice)  |
-* Core authentication building block support in Rokwire 3.0.
-** example utilizing Auth Middleman library [link](example building block that uses the Auth Middleware Library).
+* Core authentication building block support in Rokwire 3.0.   
+** example utilizing Auth Middleman library [link](example building block that uses the Auth Middleware Library).   
