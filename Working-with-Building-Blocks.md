@@ -19,6 +19,6 @@ Swagger docs available for App Config Building Block [link](https://api.rokwire.
 | Groups                                       |   |
 | Core                                         |   |
 
-Core authentication building block support in Rokwire 3.0.  
+Core authentication building block support begins with Rokwire 3.0.  
 
 ** example utilizing Auth Middleman library [link](---).  
