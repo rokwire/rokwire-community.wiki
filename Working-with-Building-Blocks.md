@@ -15,9 +15,11 @@ Swagger docs available for App Config Building Block [link](https://api.rokwire.
 | Profile                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/profileservice)  |
 | Sports                                       |   |
 | Polling                                      |   |
+| Transportation                               |   |
 | Location                                     |   |
 | Groups                                       |   |
 | Core                                         |   |
+| Web-Admin                                    |   |
 
 Core authentication building block support begins with Rokwire 3.0.  
 
