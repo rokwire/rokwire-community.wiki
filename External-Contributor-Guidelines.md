@@ -8,3 +8,6 @@ See our [Community Contributor Pipeline](https://publish.illinois.edu/bradly-ali
 ### How to make a defined contribution
 There are a number of paths to contribution, and a number of ways to do it. More details coming soon.
 
+#### Are you interested in making a contribution via Pull Request?
+Before you issue a pull request, be sure to read the Wiki stub on [Interacting with Our Repositories](https://github.com/rokwire/rokwire-community/wiki/Interacting-with-our-Repositories)
+
