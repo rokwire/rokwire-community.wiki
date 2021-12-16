@@ -1,1 +1,1 @@
-Check out our Community Navigator, a website for members, contributors, and developers interested in our open-source community. [link](https://rokwirecommunity.web.illinois.edu/)
+Check out our [Community Navigator](https://rokwirecommunity.web.illinois.edu/), a website for members, contributors, and developers interested in our open-source community.
