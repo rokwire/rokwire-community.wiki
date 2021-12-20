@@ -10,7 +10,6 @@ If you would like to make a pull request to one of our repositories, be sure to 
 |                          | App Config and Auth building blocks, Contributions Catalog |      @wenjzhu          |
 |                          | Logging, Contributions, and Profile building blocks, Auth Middleware                   |         @ywkim312         |
 |                          | API Docs
-
                    |       @bingzhang        |
 |                          | Events building block                  |                         | 
 | [core-auth-library-go](https://github.com/rokwire/core-auth-library-go/blob/develop/CODEOWNERS)           |                    |   @shurwit        |
