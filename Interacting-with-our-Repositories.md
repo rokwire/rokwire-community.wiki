@@ -7,11 +7,10 @@ If you would like to make a pull request to one of our repositories, be sure to 
 | [illinois-app](https://github.com/rokwire/illinois-app/blob/develop/CODEOWNERS)             |                    | @mihail-varbanov        |
 | [safer-illinois](https://github.com/rokwire/safer-illinois-app/blob/develop/CODEOWNERS)           |                    | @mihail-varbanov        |
 | [building-blocks-API](https://github.com/rokwire/rokwire-building-blocks-api/blob/develop/CODEOWNERS)       |                    |      @sandeep-ps       |
-|                          | App Config and Auth building blocks, Contributions Catalog |      @wenjzhu          |
-|                          | Logging, Contributions, and Profile building blocks, Auth Middleware                   |         @ywkim312         |
-|                          | API Docs
-                   |       @bingzhang        |
-|                          | Events building block                  |                         | 
+|                          | App Config and Auth building blocks, Contributions Catalog                          |      @wenjzhu           |
+|                          | Logging, Contributions, and Profile building blocks, Auth Middleware                |         @ywkim312       |
+|                          | API Docs                                                                            |       @sandeep-ps       |
+|                          | Events building block                                                               |      @bingzhang         |
 | [core-auth-library-go](https://github.com/rokwire/core-auth-library-go/blob/develop/CODEOWNERS)           |                    |   @shurwit        |
 | [talent-chooser-building-block](https://github.com/rokwire/talent-chooser-building-block/blob/develop/CODEONWERS)  |                    |   @petyos         |
 | [health-building-block](https://github.com/rokwire/health-building-block/blob/develop/CODEOWNERS)          |                    |   @petyos         |
