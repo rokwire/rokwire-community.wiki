@@ -13,7 +13,6 @@ If you would like to make a pull request to one of our repositories, be sure to 
 
                    |       @bingzhang        |
 |                          | Events building block                  |                         | 
-|--------------------------|--------------------|-------------------------|
 | [core-auth-library-go](https://github.com/rokwire/core-auth-library-go/blob/develop/CODEOWNERS)           |                    |   @shurwit        |
 | [talent-chooser-building-block](https://github.com/rokwire/talent-chooser-building-block/blob/develop/CODEONWERS)  |                    |   @petyos         |
 | [health-building-block](https://github.com/rokwire/health-building-block/blob/develop/CODEOWNERS)          |                    |   @petyos         |
