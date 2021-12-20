@@ -1,4 +1,4 @@
-The procedure for submitting an open-source contribution proposal, a bug report, or a feature request are described in the bullet points below. You can get started by filling out one of our [Github issue templates](https://github.com/rokwire/test-permissions-repo/issues/new/choose).
+The procedure for submitting an open-source contribution issue, a bug report, or a feature request are described in the bullet points below. You can get started by filling out one of our [Github issue templates](https://github.com/rokwire/test-permissions-repo/issues/new/choose).
 
 Would you like to make an open-source contribution? Propose and refine your contribution on our [discussion board](https://github.com/rokwire/rokwire-community/discussions), and then [create a Github issue](https://github.com/rokwire/test-permissions-repo/issues/new?assignees=&labels=&template=proposing-open-source-contribution.md&title=) to propose a concrete contribution. 
 
