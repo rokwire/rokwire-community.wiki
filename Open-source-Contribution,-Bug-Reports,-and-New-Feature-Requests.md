@@ -13,7 +13,7 @@ General Instructions:
 * the title of your issue should include one of the following tags as appropriate: [OPEN-SOURCE CONTRIBUTION], [BUG], or [FEATURE]. The issue submission form will populate according to the type of template you select.
 
 <p align="center">
-  <img width= 50% height= 50% src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/issue-submission-forms.png">
+  <img width= 50% height= 50% src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/issue-form-submission.png">
 </p>
 
 An example using the feature request form:
@@ -27,7 +27,7 @@ For making feature requests, fill out our general [feature request](https://gith
 * follow the template provided and complete with as much information as possible. 
 
 <p align="center">
-  <img width= 50% height= 50% src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/issue-form-submission.png">
+  <img width= 50% height= 50% src="">
 </p>
 
 An example using the open-source contributions form:
