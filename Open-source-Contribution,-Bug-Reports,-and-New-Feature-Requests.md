@@ -18,9 +18,11 @@ General Instructions:
 
 An example using the feature request form:
 
+For making feature requests, fill out our general [feature request](https://github.com/rokwire/test-permissions-repo/issues/new?template=feature_request.md) form.
+
 * label the title of your form with [FEATURE] and tag the codeowner of a specific repository. Codeowners can be found in the [Interacting with our Repositories Wiki stub](https://github.com/rokwire/rokwire-community/wiki/Interacting-with-our-Repositories).
 
-* fill out our general [feature request](https://github.com/rokwire/test-permissions-repo/issues/new?template=feature_request.md) form. For further interactions or upon the specific instructions of the codeowner, go to your repo of interest (e.g. rokwire/Safer Illinois), go to the Issues tab, and click on "New Issue".
+* for further interactions or upon the specific instructions of the codeowner, go to your repo of interest (e.g. rokwire/Safer Illinois), go to the Issues tab, and click on "New Issue".
 
 * follow the template provided and complete with as much information as possible. 
 
@@ -31,6 +33,8 @@ An example using the feature request form:
 An example using the open-source contributions form:
 
 For proposing open-source contributions, be sure to [use the open-source contribution form](https://github.com/rokwire/test-permissions-repo/issues/new?assignees=&labels=&template=proposing-open-source-contribution.md&title=).
+
+* label the title of your form with [OPEN-SOURCE CONTRIBUTION] and tag the codeowner of a specific repository. Codeowners can be found in the [Interacting with our Repositories Wiki stub](https://github.com/rokwire/rokwire-community/wiki/Interacting-with-our-Repositories).
 
 * use the Discussion board for contributions related to the [Illinois (and other Rokwire) App(s)](https://github.com/rokwire/rokwire-community/discussions), or [Documentation contributions](https://github.com/rokwire/rokwire-docs/discussions). Make sure that your proposed contribution is well-formed -- follow the instructions pinned to the Discussion boards.
 
