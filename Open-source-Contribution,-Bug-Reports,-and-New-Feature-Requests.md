@@ -24,10 +24,10 @@ For making feature requests, fill out our general [feature request](https://gith
 
 * for further interactions or upon the specific instructions of the codeowner, go to your repo of interest (e.g. rokwire/Safer Illinois), go to the Issues tab, and click on "New Issue".
 
-* follow the template provided and complete with as much information as possible. 
+* follow the template provided and complete with as much information as possible. The result should be a numbered, actionable issue as shown in the image below.
 
 <p align="center">
-  <img width= 50% height= 50% src="">
+  <img width= 50% height= 50% src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/new-issue-button.png">
 </p>
 
 An example using the open-source contributions form:
@@ -38,7 +38,7 @@ For proposing open-source contributions, be sure to [use the open-source contrib
 
 * use the Discussion board for contributions related to the [Illinois (and other Rokwire) App(s)](https://github.com/rokwire/rokwire-community/discussions), or [Documentation contributions](https://github.com/rokwire/rokwire-docs/discussions). Make sure that your proposed contribution is well-formed -- follow the instructions pinned to the Discussion boards.
 
-* please fill out the form with as many details as possible for future discussion. We will acknowledge your request!
+* please fill out the form with as many details as possible for future discussion. The result should be a numbered, actionable issue. We will acknowledge your request!
 
 <p align="center">
   <img width= 50% height= 50% src="https://github.com/rokwire/rokwire-community/blob/master/Media%20Assets/issue-template-open-source.png">
