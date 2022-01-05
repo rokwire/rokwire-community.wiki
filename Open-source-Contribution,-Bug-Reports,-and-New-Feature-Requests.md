@@ -4,7 +4,7 @@ Would you like to make an open-source contribution? Propose and refine your cont
 
 If you find a specific, reproducible malfunction in one of the Rokwire apps (e.g. Safer Illinois, Illinois App), please alert us by using our [bug reporting template](https://github.com/rokwire/test-permissions-repo/issues/new?assignees=&labels=&template=bug_report.md&title=). 
 
-We also accept [feature requests](https://github.com/rokwire/test-permissions-repo/issues/new?assignees=&labels=&template=feature_request.md&title=), although most discussions about proposing features should be restricted to the discussion board. The feature request form is meant for suggesting improvements to existing features, and all requests are targeted at the internal development team. 
+We also accept [feature requests](https://github.com/rokwire/test-permissions-repo/issues/new?assignees=&labels=&template=feature_request.md&title=), although most discussions about proposing features should be restricted to the discussion board. The feature request form is meant for suggesting specific improvements to existing features, and all requests are targeted at the internal development team. 
 
 Whatever your issue, please make sure that this is not a duplicate effort by searching the issues list in the appropriate repository. Please follow the provided template and look forward to your submission.
 
