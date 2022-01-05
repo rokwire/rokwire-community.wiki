@@ -8,7 +8,7 @@ We also accept [feature requests](https://github.com/rokwire/test-permissions-re
 
 Whatever your issue, please make sure that this is not a duplicate effort by searching the issues list in the appropriate repository. Please follow the provided template and look forward to your submission.
 
-Instructions:
+General Instructions:
 
 * the title of your issue should include one of the following tags as appropriate: [OPEN-SOURCE CONTRIBUTION], [BUG], or [FEATURE]. The issue submission form will populate according to the type of template you select.
 
@@ -18,9 +18,9 @@ Instructions:
 
 An example using the feature request form:
 
-* label the title of your form with [FEATURE], tag the codeowner of a specific repository
+* label the title of your form with [FEATURE] and tag the codeowner of a specific repository. Codeowners can be found in the [Interacting with our Repositories Wiki stub](https://github.com/rokwire/rokwire-community/wiki/Interacting-with-our-Repositories).
 
-* fill out our general [feature request](https://github.com/rokwire/test-permissions-repo/issues/new?template=feature_request.md) form, or go to your repo of interest (e.g. rokwire/Safer Illinois), go to the Issues tab, and click on "New Issue".
+* fill out our general [feature request](https://github.com/rokwire/test-permissions-repo/issues/new?template=feature_request.md) form. For further interactions or upon the specific instructions of the codeowner, go to your repo of interest (e.g. rokwire/Safer Illinois), go to the Issues tab, and click on "New Issue".
 
 * follow the template provided and complete with as much information as possible. 
 
