@@ -6,7 +6,7 @@ When you make a pull request to one of our repos, you will be asked to request a
 
 |    Repository (public)   |    Subdirectory    |  Code Owner (Github ID) | 
 |--------------------------|--------------------|-------------------------|
-| [illinois-app](https://github.com/rokwire/illinois-app/blob/develop/CODEOWNERS)             |                    | @misho        |
+| [illinois-app](https://github.com/rokwire/illinois-app/blob/develop/CODEOWNERS)             |                    | @mihail-varbanov        |
 | [safer-illinois](https://github.com/rokwire/safer-illinois-app/blob/develop/CODEOWNERS)           |                    | @mihail-varbanov        |
 | [events-manager](https://github.com/rokwire/events-manager/blob/develop/CODEOWNERS)         |                    |    @bingzhang           | 
 | [building-blocks-API](https://github.com/rokwire/rokwire-building-blocks-api/blob/develop/CODEOWNERS)       |                    |      @sandeep-ps       |
