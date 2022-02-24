@@ -45,4 +45,4 @@ Check out our API! [link](https://github.com/rokwire/rokwire-building-blocks-api
 
 #### More information about Building Blocks
   
-[Existing and Proposed Building Blocks](https://github.com/rokwire/rokwire-community/wiki/Existing-and-Proposed-Building-Blocks), [Rokwire Dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary)
+[Working with Building Blocks](https://github.com/rokwire/rokwire-community/wiki/Working-with-Building-Blocks), [Rokwire Dictionary](https://github.com/rokwire/rokwire-community/wiki/Rokwire-Dictionary)
