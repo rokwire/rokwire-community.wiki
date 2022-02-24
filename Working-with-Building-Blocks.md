@@ -4,7 +4,7 @@ Building Blocks API [link](https://github.com/rokwire/rokwire-building-blocks-ap
 ## Technical Docs for Building Block API
 Swagger docs available for App Config Building Block [link](https://api.rokwire.illinois.edu/docs/)    
 
-## Building Blocks (API with link)
+## Publicly-available Building Blocks (API with link)
 | Building Block Name                          | Location          |
 |----------------------------------------------|-------------------|
 | App Config                                   | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/appconfigservice)  |
