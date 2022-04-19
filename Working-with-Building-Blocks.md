@@ -1,5 +1,7 @@
-## We have an API for working with Building Blocks
+## Tools for development (API, Instances):
 Building Blocks API [link](https://github.com/rokwire/rokwire-building-blocks-api)  
+
+Flutter plug-in (client specific applications) [link](https://github.com/rokwire/app-flutter-plugin/tree/2152327f02516db6e92e31101e897240750bc145)
 
 ## Technical Docs for Building Block API
 Swagger docs available for App Config Building Block [link](https://api.rokwire.illinois.edu/docs/)    
@@ -13,10 +15,14 @@ Swagger docs available for App Config Building Block [link](https://api.rokwire.
 | Example**                                    | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/auth-middleware-test-svc)  |
 | Logging                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/loggingservice)  |
 | Profile                                      | [link](https://github.com/rokwire/rokwire-building-blocks-api/tree/develop/profileservice)  |
+| Talent Chooser                               | [link](https://github.com/rokwire/talent-chooser-building-block) |
+| Logging Library                              | [link](https://github.com/rokwire/logging-library-go)            |
+| Health                                       | [link](https://github.com/rokwire/health-building-block)         |
 | Sports                                       |   |
-| Polling                                      |   |
+| Polls                                        |   |
 | Transportation                               |   |
 | Location                                     |   |
+| Content                                      |   |
 | Groups                                       |   |
 | Core                                         |   |
 | Web-Admin                                    |   |
